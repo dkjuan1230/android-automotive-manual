@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Welcome",
+    "level": 1,
+    "fileName": "page_0_en.html",
+    "parentName": "root",
+    "weight": 1,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Display",
+    "level": 1,
+    "fileName": "page_1_en.html",
+    "parentName": "root",
+    "weight": 2,
+    "type": "container",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Brightness",
+    "level": 2,
+    "fileName": "page_2_en.html",
+    "parentName": "Display",
+    "weight": 3,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Language",
+    "level": 2,
+    "fileName": "page_3_en.html",
+    "parentName": "Display",
+    "weight": 4,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Audio",
+    "level": 1,
+    "fileName": "page_4_en.html",
+    "parentName": "root",
+    "weight": 5,
+    "type": "container",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Volume",
+    "level": 2,
+    "fileName": "page_5_en.html",
+    "parentName": "Audio",
+    "weight": 6,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  }
+]

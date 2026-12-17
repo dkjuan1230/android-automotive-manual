@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 激活状态（文本不为空时） -->
+    <item android:state_activated="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="14px" />
+            <solid android:color="@color/dialogBgBtnRight" />
+        </shape>
+    </item>
+    <!-- 选中状态 -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="14px" />
+            <solid android:color="@color/dialogBgBtnRight" />
+        </shape>
+    </item>
+    <!-- 按下状态的背景颜色 -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="14px" />
+            <solid android:color="@color/dialogBgBtnRight" />
+            <!--            <stroke android:width="15dp" android:color="#CACEDA" />-->
+        </shape>
+    </item>
+    <!-- 正常状态的背景颜色 -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="14px" />
+            <solid android:color="@color/dialogBgRight" />
+            <!--            <stroke android:width="15dp" android:color="#CACEDA" />-->
+        </shape>
+    </item>
+</selector>

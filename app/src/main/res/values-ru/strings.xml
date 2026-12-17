@@ -1,0 +1,249 @@
+<resources>
+    <string name="app_name">Руководство владельца</string>
+    <string name="tab_recommend">Быстрый Старт</string>
+    <string name="tab_highlight">Основные функции</string>
+    <string name="tab_voice_skill">Голосовые навыки</string>
+    <string name="tab_user_manual">Руководство пользователя</string>
+    <string name="quick_start_title">Быстрый Старт</string>
+    <string name="quick_start_first_title">Лёгкий Старт</string>
+    <string name="quick_start_first_subtitle">Основное Руководство для Новых Владельцев</string>
+    <string name="quick_start_first_description">Начните легко с первой поездки</string>
+    <string name="quick_start_second_title">Основы Вождения</string>
+    <string name="quick_start_second_subtitle">Руководство по Функциям Вождения</string>
+    <string name="quick_start_second_description">Комфортная помощь, быстрый старт</string>
+    <string name="quick_start_third_title">Мультимедийная Система</string>
+    <string name="quick_start_third_subtitle">Базовый Учебник по Системе</string>
+    <string name="quick_start_third_description">Плавная работа, умный опыт</string>
+    <string name="text_edit_hint">  Поиск</string>
+    <string name="text_no_search_app">Нет связанных приложений</string>
+
+    <!--搜索-->
+    <string name="confirm">Подтвердить</string>
+    <string name="search">Искать</string>
+    <string name="done">Готово</string>
+    <string name="clear">Очистить все</string>
+    <string name="cancel">Отменить</string>
+    <string name="del_all">Подтвердить удаление всей истории поиска?</string>
+    <string name="no_search_history">Нет истории поиска</string>
+    <string name="no_search_result">Нет результатов поиска</string>
+    <string name="label_search_history">История поиска</string>
+
+    <!-- 亮点功能标题 -->
+    <string name="highlight_title">Основные функции</string>
+
+    <!-- 其他模块的字符串资源也可以添加 -->
+    <!-- 外观 -->
+    <string name="highlight_appearance_title">Экстерьер</string>
+    <string name="highlight_appearance_subtitle">Дизайн, Вдохновлённый Светом</string>
+    <string name="highlight_appearance_description">Естественное сияние, покоряющее сердца всех.</string>
+
+    <!-- 内饰 -->
+    <string name="highlight_interior_title">Интерьер</string>
+    <string name="highlight_interior_subtitle">Дизайн Салона в Стиле Минималистичного Люкса</string>
+    <string name="highlight_interior_description">Чистый комфорт, восстанавливающий суть вождения.</string>
+
+    <!-- 健康 -->
+    <string name="highlight_health_title">Здоровье</string>
+    <string name="highlight_health_subtitle">Чистый Салон без Формальдегида и Бензола</string>
+    <string name="highlight_health_description">Многомерная защита для чистого пространства. Здоровье семьи на первом месте.</string>
+
+    <!-- 空间 -->
+    <string name="highlight_space_title">Пространство</string>
+    <string name="highlight_space_subtitle">Роскошное Третье Семейное Пространство</string>
+    <string name="highlight_space_description">Размеры пространства за пределами размера, ваш мобильный дом.</string>
+
+    <!-- 安全 -->
+    <string name="highlight_safety_title">Безопасность</string>
+    <string name="highlight_safety_subtitle">Система Защиты Безопасности "Предельный Щит"</string>
+    <string name="highlight_safety_description">Броневая безопасность кузова для идеального чувства защищённости на дороге.</string>
+
+    <!-- 续航 -->
+    <string name="highlight_endurance_title">Запас Хода</string>
+    <string name="highlight_endurance_subtitle">Превосходный Реальный Запас Хода</string>
+    <string name="highlight_endurance_description">Отсутствие беспокойства — это лишь минимум. Низкое потребление, высокая эффективность, чтобы ехать дальше.</string>
+
+    <!-- 保障 -->
+    <string name="highlight_guarantee_title">Качество</string>
+    <string name="highlight_guarantee_subtitle">Гарантия Качества Высокотехнологичного Производства</string>
+    <string name="highlight_guarantee_description">Система высокотехнологичного производства Blue Valley Magna, полная гарантия качества.</string>
+
+    <!-- 智驾 -->
+    <string name="highlight_intelligent_driving_title">Умное Вождение</string>
+    <string name="highlight_intelligent_driving_subtitle">Умное Вождение с Полным Восприятием</string>
+    <string name="highlight_intelligent_driving_description">Эффективное восприятие, удвоенная защита.</string>
+
+    <!-- 交互 -->
+    <string name="highlight_interaction_title">Взаимодействие</string>
+    <string name="highlight_interaction_subtitle">Саморазвивающееся Экосистемное Взаимодействие</string>
+    <string name="highlight_interaction_description">Тысячи слов, одно нажатие для решения.</string>
+
+    <string name="voice_skill_title">Голосовые навыки</string>
+
+    <!-- 语音技巧模块的字符串资源 -->
+    <string name="voice_skill_car_title">Без активации</string>
+    <string name="voice_skill_car_hint"></string>
+    <string name="voice_skill_car_destination">Команды Без Активации</string>
+    <string name="voice_skill_car_destination_tip0">Команды Без Активации</string>
+    <string name="voice_skill_car_destination_tip1">Вернуться на главный экран</string>
+    <string name="voice_skill_car_destination_tip2">Увеличить Громкость</string>
+    <string name="voice_skill_car_destination_tip3">Уменьшить Громкость</string>
+    <string name="voice_skill_car_destination_tip4">Включить Звук</string>
+    <string name="voice_skill_car_destination_tip5">Выключить Звук</string>
+    <string name="voice_skill_car_destination_tip6">Увеличить Яркость</string>
+    <string name="voice_skill_car_destination_tip7">Уменьшить Яркость</string>
+    <string name="voice_skill_car_destination_tip8">Выключить экран (кроме приборной панели на центральном экране)</string>
+
+    <!-- 语音技巧模块的字符串资源 -->
+    <string name="voice_skill_navigation_title">Навигация</string>
+    <string name="voice_skill_navigation_hint">Скажите "Цзиху Цзиху" или нажмите голосовую кнопку справа на руле, затем скажите</string>
+    <string name="voice_skill_navigation_destination">Пункт Назначения</string>
+    <!--    <string name="voice_skill_navigation_destination_home">导航回家</string>-->
+    <!--    <string name="voice_skill_navigation_destination_company">导航去公司</string>-->
+    <string name="voice_skill_navigation_destination_tiananmen">Я хочу поехать на Тяньаньмэнь</string>
+    <string name="voice_skill_navigation_destination_tiananmen1">Навигация на заправку</string>
+    <!--    <string name="voice_skill_navigation_destination_tiananmen2">查询当前位置</string>-->
+    <string name="voice_skill_navigation_surrounding_search">Поиск Рядом</string>
+    <string name="voice_skill_navigation_surrounding_charging_station">Найти ближайшие зарядные станции</string>
+    <string name="voice_skill_navigation_surrounding_parking_lot">Найти ближайшую парковку</string>
+    <string name="voice_skill_navigation_surrounding_supermarket">Поиск ближайших супермаркетов</string>
+    <string name="voice_skill_navigation_surrounding_car_wash">Я хочу помыть машину</string>
+    <string name="voice_skill_navigation_surrounding_charging">Я хочу зарядить</string>
+    <string name="voice_skill_navigation_map_operation">Управление Картой</string>
+    <string name="voice_skill_navigation_map_open_traffic">Показать пробки</string>
+    <string name="voice_skill_navigation_map_close_traffic">Скрыть пробки</string>
+    <string name="voice_skill_navigation_map_switch_2d">Переключить карту в 2D режим</string>
+    <string name="voice_skill_navigation_map_switch_3d">Переключить карту в 3D режим</string>
+    <string name="voice_skill_navigation_map_switch_howlong">Сколько осталось до прибытия</string>
+
+    <string name="voice_skill_multimedia_title">Медиа</string>
+    <string name="voice_skill_multimedia_hint"></string>
+    <string name="voice_skill_multimedia_play_music">Музыка</string>
+    <string name="voice_skill_multimedia_play_music_general">Включить музыку</string>
+    <string name="voice_skill_multimedia_play_music_desire">Я хочу послушать музыку</string>
+    <string name="voice_skill_multimedia_play_music_specific">Включить Цилисян</string>
+    <string name="voice_skill_multimedia_play_music_artist">Включить песни Энди Лау</string>
+    <string name="voice_skill_multimedia_play_video">Видео</string>
+    <string name="voice_skill_multimedia_play_video_general">Включить видео</string>
+    <string name="voice_skill_multimedia_play_video_specific">Я хочу посмотреть фильм</string>
+    <string name="voice_skill_multimedia_play_video_specific1">Я хочу посмотреть Операцию "Красное Море"</string>
+    <string name="voice_skill_multimedia_listen_radio">Радио</string>
+    <string name="voice_skill_multimedia_listen_radio_general">Я хочу послушать радио</string>
+    <string name="voice_skill_multimedia_listen_radio_specific">Включить радио</string>
+    <string name="voice_skill_multimedia_listen_radio_specific1">Слушать FM</string>
+    <string name="voice_skill_multimedia_listen_audio">Аудио</string>
+    <string name="voice_skill_multimedia_listen_audio_cross_talk">Я хочу послушать юмористический диалог</string>
+    <string name="voice_skill_multimedia_listen_audio_news">Включить развлекательные новости</string>
+    <string name="voice_skill_multimedia_listen_audio_news1">Я хочу послушать аудиокниги</string>
+    <string name="voice_skill_multimedia_control_play">Управление Воспроизведением</string>
+    <string name="voice_skill_multimedia_control_play_previous">Предыдущий/Следующий</string>
+    <string name="voice_skill_multimedia_control_play_next">Пауза/Воспроизведение</string>
+    <string name="voice_skill_multimedia_control_play_pause">Случайное Воспроизведение</string>
+
+    <string name="voice_skill_phone_title">Телефон</string>
+    <string name="voice_skill_phone_hint"></string>
+    <string name="voice_skill_phone_call">Совершить Звонок</string>
+    <string name="voice_skill_phone_call_general">Я хочу позвонить</string>
+    <string name="voice_skill_phone_call_specific">Позвонить #контакту#</string>
+    <string name="voice_skill_phone_call_history">Позвонить на #номер#</string>
+    <string name="voice_skill_phone_call_answer">Позвонить в службу поддержки</string>
+    <string name="voice_skill_phone_call_callback">Повторный Набор</string>
+    <string name="voice_skill_phone_redial_callback">Перезвонить</string>
+    <string name="voice_skill_phone_customer_service">Просмотр Телефона</string>
+    <string name="voice_skill_phone_customer_service_call">Просмотр Истории Звонков</string>
+    <string name="voice_skill_phone_customer_service_desire">Открыть Контакты</string>
+
+    <string name="voice_skill_air_conditioner_title">Кондиционер</string>
+    <string name="voice_skill_air_conditioner_hint">Скажите "Цзиху Цзиху" или нажмите голосовую кнопку справа на руле, затем скажите</string>
+    <string name="voice_skill_air_conditioner_switch">Вкл/Выкл Кондиционера</string>
+    <string name="voice_skill_air_conditioner_switch_on">Включить Кондиционер</string>
+    <string name="voice_skill_air_conditioner_switch_off">Выключить Кондиционер</string>
+    <string name="voice_skill_air_conditioner_temperature">Регулировка Температуры</string>
+    <string name="voice_skill_air_conditioner_temperature_set">Установить температуру на 26°C</string>
+    <string name="voice_skill_air_conditioner_temperature_decrease">Понизить температуру</string>
+    <string name="voice_skill_air_conditioner_temperature_passenger_max">Установить температуру на максимум</string>
+    <string name="voice_skill_air_conditioner_fan_speed">Скорость Вентилятора</string>
+    <string name="voice_skill_air_conditioner_fan_speed_set">Установить скорость вентилятора на уровень 2</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease">Уменьшить скорость вентилятора</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease1">Установить скорость вентилятора на максимум</string>
+    <string name="voice_skill_air_conditioner_direction">Направление Воздуха</string>
+    <string name="voice_skill_air_conditioner_direction_face">Включить обдув лица</string>
+    <string name="voice_skill_air_conditioner_direction_window">Включить обдув окна</string>
+    <string name="voice_skill_air_conditioner_direction_feet">Включить обдув ног</string>
+    <string name="voice_skill_air_conditioner_cycle_defrost">Регулировка Режима</string>
+    <string name="voice_skill_air_conditioner_cycle_external">Включить внешнюю циркуляцию</string>
+    <string name="voice_skill_air_conditioner_cycle_internal_off">Включить Кондиционер</string>
+    <string name="voice_skill_air_conditioner_defrost_front">Включить передний обогреватель</string>
+
+
+    <string name="voice_skill_vehicle_settings_title">Управление автомобилем</string>
+    <string name="voice_skill_vehicle_settings_hint"></string>
+    <string name="voice_skill_vehicle_settings_window">Управление Окнами</string>
+    <string name="voice_skill_vehicle_settings_window_front_open">Открыть окна</string>
+    <string name="voice_skill_vehicle_settings_window_driver_half">Закрыть окна</string>
+    <string name="voice_skill_vehicle_settings_mirror">Переключатель зеркал</string>
+    <string name="voice_skill_vehicle_settings_mirror_close">Выключить зеркала</string>
+    <string name="voice_skill_vehicle_settings_mirror_open">Включить зеркала</string>
+    <string name="voice_skill_vehicle_settings_volume">Регулировка Громкости</string>
+    <string name="voice_skill_vehicle_settings_volume_increase">Сделать громче</string>
+    <string name="voice_skill_vehicle_settings_volume_navigation_decrease">Уменьшить громкость навигации</string>
+    <string name="voice_skill_vehicle_settings_volume_music_increase">Сделать музыку громче</string>
+    <string name="voice_skill_vehicle_settings_brightness">Регулировка Яркости</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_bright">Уменьшить яркость экрана</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_dark">Увеличить яркость экрана</string>
+    <string name="voice_skill_vehicle_settings_mode_switch">Тёмный/Светлый Режим</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example">Переключить на светлый режим</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example1">Переключить на тёмный режим</string>
+
+    <!-- 续航查询 -->
+    <string name="voice_skill_info_range_title">Поиск</string>
+    <string name="voice_skill_info_query">Запрос Запаса Хода (Электромобиль)</string>
+    <string name="voice_skill_info_query1">Проверить оставшийся запас хода</string>
+    <string name="voice_skill_info_query2">Проверить оставшийся заряд батареи</string>
+    <!--    <string name="voice_skill_info_query_range">能耗查询（新能源）</string>-->
+    <!--    <string name="voice_skill_info_query_range1">查询小计能耗</string>-->
+    <!--    <string name="voice_skill_info_query_range2">查询累计能耗</string>-->
+    <string name="voice_skill_info_query_battery">Запрос Погоды</string>
+    <string name="voice_skill_info_query_battery1">Расскажи о погоде на сегодня</string>
+    <string name="voice_skill_info_query_battery2">Индекс мойки автомобиля в Пекине</string>
+
+    <!-- 能耗查询 -->
+    <string name="voice_skill_info_query_energy">Расход Энергии</string>
+    <string name="voice_skill_info_query_energy_trip">Проверить расход за поездку</string>
+    <string name="voice_skill_info_query_energy_total">Проверить общий расход</string>
+
+    <!-- 天气查询 -->
+    <string name="voice_skill_weather_query">Запрос Погоды</string>
+    <string name="voice_skill_weather_query_today">Расскажи о погоде на сегодня</string>
+    <string name="voice_skill_weather_query_rain">Будет ли сегодня дождь?</string>
+    <string name="voice_skill_weather_query_general">Как сегодня?</string>
+    <string name="voice_skill_weather_query_car_wash">Индекс мойки автомобиля сегодня</string>
+    <string name="voice_skill_weather_query_dress_code">Рекомендации по одежде для Шанхая</string>
+
+    <string name="user_manual_title">Руководство пользователя</string>
+    <!-- 用户手册模块的字符串资源 -->
+    <string name="user_manual_section_one_title">Добро Пожаловать</string>
+    <string name="user_manual_section_one_path">N50AS/content/n50ai_om_00.html</string>
+    <string name="user_manual_section_two_title">Основные Операции с Автомобилем</string>
+    <string name="user_manual_section_two_path">N50AS/content/n50ai_om_0201.html</string>
+    <string name="user_manual_section_three_title">Функции Умного Вождения</string>
+    <string name="user_manual_section_three_path">N50AS/content/n50ai_om_040201.html</string>
+    <string name="search_clear">Очистить</string>
+
+    <!-- 亮点功能 - 分区标题 -->
+    <string name="owner_must_see">Обязательно к просмотру</string>
+    <string name="highlight_tips">Полезные Советы</string>
+
+    <!-- 亮点功能 - 顶部Banner卡片 -->
+    <string name="highlight_top_cross_screen">Подключение Экранов</string>
+    <string name="highlight_top_super_chip">Суперчип</string>
+    <string name="highlight_top_overhead_screen">Верхний Экран</string>
+    <string name="highlight_top_smart_assistant">Умный Ассистент</string>
+
+    <!-- 亮点功能 - 车主必看卡片 -->
+    <string name="highlight_must_see_welcome">Добро Пожаловать</string>
+    <string name="highlight_must_see_exterior">Экстерьер Автомобиля</string>
+    <string name="highlight_must_see_notice">Уведомление Пользователя</string>
+    <string name="highlight_must_see_tips">Советы</string>
+    <string name="highlight_must_see_icons">Руководство по Значкам</string>
+    <string name="highlight_must_see_recycling">Переработка и Экология</string>
+</resources>

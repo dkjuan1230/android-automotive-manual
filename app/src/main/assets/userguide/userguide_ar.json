@@ -1,0 +1,62 @@
+[
+  {
+    "title": "مرحبا",
+    "level": 1,
+    "fileName": "page_0_ar.html",
+    "parentName": "root",
+    "weight": 1,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "الشاشة",
+    "level": 1,
+    "fileName": "page_1_ar.html",
+    "parentName": "root",
+    "weight": 2,
+    "type": "container",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "السطوع",
+    "level": 2,
+    "fileName": "page_2_ar.html",
+    "parentName": "الشاشة",
+    "weight": 3,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "اللغة",
+    "level": 2,
+    "fileName": "page_3_ar.html",
+    "parentName": "الشاشة",
+    "weight": 4,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "الصوت",
+    "level": 1,
+    "fileName": "page_4_ar.html",
+    "parentName": "root",
+    "weight": 5,
+    "type": "container",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "مستوى الصوت",
+    "level": 2,
+    "fileName": "page_5_ar.html",
+    "parentName": "الصوت",
+    "weight": 6,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  }
+]

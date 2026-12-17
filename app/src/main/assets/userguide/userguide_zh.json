@@ -1,0 +1,62 @@
+[
+  {
+    "title": "欢迎",
+    "level": 1,
+    "fileName": "page_0_zh.html",
+    "parentName": "root",
+    "weight": 1,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "显示",
+    "level": 1,
+    "fileName": "page_1_zh.html",
+    "parentName": "root",
+    "weight": 2,
+    "type": "container",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "亮度",
+    "level": 2,
+    "fileName": "page_2_zh.html",
+    "parentName": "显示",
+    "weight": 3,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "语言",
+    "level": 2,
+    "fileName": "page_3_zh.html",
+    "parentName": "显示",
+    "weight": 4,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "音频",
+    "level": 1,
+    "fileName": "page_4_zh.html",
+    "parentName": "root",
+    "weight": 5,
+    "type": "container",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "音量",
+    "level": 2,
+    "fileName": "page_5_zh.html",
+    "parentName": "音频",
+    "weight": 6,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  }
+]

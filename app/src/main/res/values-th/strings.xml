@@ -1,0 +1,249 @@
+<resources>
+    <string name="app_name">คู่มือสำหรับเจ้าของรถ</string>
+    <string name="tab_recommend">เริ่มต้นอย่างรวดเร็ว</string>
+    <string name="tab_highlight">ฟีเจอร์เด่น</string>
+    <string name="tab_voice_skill">ทักษะการควบคุมด้วยเสียง</string>
+    <string name="tab_user_manual">คู่มือผู้ใช้</string>
+    <string name="quick_start_title">เริ่มต้นอย่างรวดเร็ว</string>
+    <string name="quick_start_first_title">เริ่มต้นง่ายๆ</string>
+    <string name="quick_start_first_subtitle">คู่มือสำคัญสำหรับเจ้าของรถใหม่</string>
+    <string name="quick_start_first_description">เริ่มต้นการขับขี่ครั้งแรกอย่างง่ายดาย</string>
+    <string name="quick_start_second_title">พื้นฐานการขับขี่</string>
+    <string name="quick_start_second_subtitle">คู่มือการใช้งานฟังก์ชันการขับขี่</string>
+    <string name="quick_start_second_description">ความช่วยเหลือที่สะดวกสบาย เริ่มต้นอย่างรวดเร็ว</string>
+    <string name="quick_start_third_title">ระบบอินโฟเทนเมนต์</string>
+    <string name="quick_start_third_subtitle">บทเรียนพื้นฐานการโต้ตอบกับระบบ</string>
+    <string name="quick_start_third_description">การทำงานที่ลื่นไหล ประสบการณ์อัจฉริยะ</string>
+    <string name="text_edit_hint">  ค้นหา</string>
+    <string name="text_no_search_app">ไม่มีแอปที่เกี่ยวข้อง</string>
+
+    <!--搜索-->
+    <string name="confirm">ยืนยัน</string>
+    <string name="search">ค้นหา</string>
+    <string name="done">เสร็จสิ้น</string>
+    <string name="clear">ล้างทั้งหมด</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="del_all">ยืนยันการลบประวัติการค้นหาทั้งหมด?</string>
+    <string name="no_search_history">ไม่มีประวัติการค้นหา</string>
+    <string name="no_search_result">ไม่มีผลการค้นหา</string>
+    <string name="label_search_history">ประวัติการค้นหา</string>
+
+    <!-- 亮点功能标题 -->
+    <string name="highlight_title">ฟีเจอร์เด่น</string>
+
+    <!-- 其他模块的字符串资源也可以添加 -->
+    <!-- 外观 -->
+    <string name="highlight_appearance_title">ภายนอก</string>
+    <string name="highlight_appearance_subtitle">การออกแบบที่ได้รับแรงบันดาลใจจากแสง</string>
+    <string name="highlight_appearance_description">ความเปล่งประกายตามธรรมชาติที่ดึงดูดใจทุกคน</string>
+
+    <!-- 内饰 -->
+    <string name="highlight_interior_title">ภายใน</string>
+    <string name="highlight_interior_subtitle">การออกแบบห้องโดยสารหรูหราเรียบง่าย</string>
+    <string name="highlight_interior_description">ความสะดวกสบายที่บริสุทธิ์ ฟื้นคืนแก่นแท้ของการขับขี่</string>
+
+    <!-- 健康 -->
+    <string name="highlight_health_title">สุขภาพ</string>
+    <string name="highlight_health_subtitle">ห้องโดยสารบริสุทธิ์ ปลอดฟอร์มาลดีไฮด์ ปลอดเบนซีน</string>
+    <string name="highlight_health_description">การปกป้องหลายมิติเพื่อพื้นที่บริสุทธิ์ สุขภาพครอบครัวมาก่อน</string>
+
+    <!-- 空间 -->
+    <string name="highlight_space_title">พื้นที่</string>
+    <string name="highlight_space_subtitle">พื้นที่ที่สามหรูหราสำหรับครอบครัว</string>
+    <string name="highlight_space_description">มิติพื้นที่เกินกว่าขนาด มอบบ้านเคลื่อนที่ให้คุณ</string>
+
+    <!-- 安全 -->
+    <string name="highlight_safety_title">ความปลอดภัย</string>
+    <string name="highlight_safety_subtitle">ระบบปกป้องความปลอดภัยโล่สูงสุด</string>
+    <string name="highlight_safety_description">ความปลอดภัยตัวถังระดับเกราะ เพื่อความรู้สึกปลอดภัยสมบูรณ์แบบบนท้องถนน</string>
+
+    <!-- 续航 -->
+    <string name="highlight_endurance_title">ระยะทาง</string>
+    <string name="highlight_endurance_subtitle">ระยะทางจริงที่เหนือกว่าทุกรอบด้าน</string>
+    <string name="highlight_endurance_description">ไร้ความกังวลเป็นเพียงพื้นฐาน บริโภคต่ำ ประสิทธิภาพสูง เพื่อไปได้ไกลกว่า</string>
+
+    <!-- 保障 -->
+    <string name="highlight_guarantee_title">คุณภาพ</string>
+    <string name="highlight_guarantee_subtitle">การรับประกันคุณภาพการผลิตอัจฉริยะระดับสูง</string>
+    <string name="highlight_guarantee_description">ระบบการผลิตอัจฉริยะระดับสูง Blue Valley Magna การรับประกันคุณภาพเต็มรูปแบบ</string>
+
+    <!-- 智驾 -->
+    <string name="highlight_intelligent_driving_title">การขับขี่อัจฉริยะ</string>
+    <string name="highlight_intelligent_driving_subtitle">การขับขี่อัจฉริยะด้วยการรับรู้เต็มรูปแบบ</string>
+    <string name="highlight_intelligent_driving_description">การรับรู้ที่มีประสิทธิภาพ การปกป้องที่เพิ่มขึ้นเป็นสองเท่า</string>
+
+    <!-- 交互 -->
+    <string name="highlight_interaction_title">การโต้ตอบ</string>
+    <string name="highlight_interaction_subtitle">การโต้ตอบระบบนิเวศที่พัฒนาตนเอง</string>
+    <string name="highlight_interaction_description">พันคำพูด จัดการได้ด้วยการแตะเพียงครั้งเดียว</string>
+
+    <string name="voice_skill_title">ทักษะการควบคุมด้วยเสียง</string>
+
+    <!-- 语音技巧模块的字符串资源 -->
+    <string name="voice_skill_car_title">ไม่ต้องปลุก</string>
+    <string name="voice_skill_car_hint"></string>
+    <string name="voice_skill_car_destination">คำสั่งไม่ต้องปลุก</string>
+    <string name="voice_skill_car_destination_tip0">คำสั่งไม่ต้องปลุก</string>
+    <string name="voice_skill_car_destination_tip1">กลับไปยังหน้าหลัก</string>
+    <string name="voice_skill_car_destination_tip2">เพิ่มเสียง</string>
+    <string name="voice_skill_car_destination_tip3">ลดเสียง</string>
+    <string name="voice_skill_car_destination_tip4">เปิดเสียง</string>
+    <string name="voice_skill_car_destination_tip5">ปิดเสียง</string>
+    <string name="voice_skill_car_destination_tip6">เพิ่มความสว่างหน้าจอ</string>
+    <string name="voice_skill_car_destination_tip7">ลดความสว่างหน้าจอ</string>
+    <string name="voice_skill_car_destination_tip8">ปิดหน้าจอ (ยกเว้นแผงหน้าปัดบนจอกลาง)</string>
+
+    <!-- 语音技巧模块的字符串资源 -->
+    <string name="voice_skill_navigation_title">การนำทาง</string>
+    <string name="voice_skill_navigation_hint">พูดว่า "จี๋หู จี๋หู" หรือกดปุ่มเสียงด้านขวาของพวงมาลัย แล้วพูดว่า</string>
+    <string name="voice_skill_navigation_destination">จุดหมายปลายทาง</string>
+    <!--    <string name="voice_skill_navigation_destination_home">导航回家</string>-->
+    <!--    <string name="voice_skill_navigation_destination_company">导航去公司</string>-->
+    <string name="voice_skill_navigation_destination_tiananmen">ฉันอยากไปเทียนอันเหมิน</string>
+    <string name="voice_skill_navigation_destination_tiananmen1">นำทางไปปั๊มน้ำมัน</string>
+    <!--    <string name="voice_skill_navigation_destination_tiananmen2">查询当前位置</string>-->
+    <string name="voice_skill_navigation_surrounding_search">ค้นหาใกล้เคียง</string>
+    <string name="voice_skill_navigation_surrounding_charging_station">ค้นหาสถานีชาร์จใกล้เคียง</string>
+    <string name="voice_skill_navigation_surrounding_parking_lot">ค้นหาที่จอดรถที่ใกล้ที่สุด</string>
+    <string name="voice_skill_navigation_surrounding_supermarket">ค้นหาซูเปอร์มาร์เก็ตใกล้เคียง</string>
+    <string name="voice_skill_navigation_surrounding_car_wash">ฉันต้องการล้างรถ</string>
+    <string name="voice_skill_navigation_surrounding_charging">ฉันต้องการชาร์จ</string>
+    <string name="voice_skill_navigation_map_operation">การใช้งานแผนที่</string>
+    <string name="voice_skill_navigation_map_open_traffic">แสดงการจราจร</string>
+    <string name="voice_skill_navigation_map_close_traffic">ซ่อนการจราจร</string>
+    <string name="voice_skill_navigation_map_switch_2d">เปลี่ยนแผนที่เป็นโหมด 2 มิติ</string>
+    <string name="voice_skill_navigation_map_switch_3d">เปลี่ยนแผนที่เป็นโหมด 3 มิติ</string>
+    <string name="voice_skill_navigation_map_switch_howlong">อีกนานแค่ไหนถึงจะถึง</string>
+
+    <string name="voice_skill_multimedia_title">สื่อ</string>
+    <string name="voice_skill_multimedia_hint"></string>
+    <string name="voice_skill_multimedia_play_music">เพลง</string>
+    <string name="voice_skill_multimedia_play_music_general">เล่นเพลง</string>
+    <string name="voice_skill_multimedia_play_music_desire">ฉันอยากฟังเพลง</string>
+    <string name="voice_skill_multimedia_play_music_specific">เล่น ชีลี่เซียง</string>
+    <string name="voice_skill_multimedia_play_music_artist">เล่นเพลงของ หลิวเต๋อหัว</string>
+    <string name="voice_skill_multimedia_play_video">วิดีโอ</string>
+    <string name="voice_skill_multimedia_play_video_general">เล่นวิดีโอ</string>
+    <string name="voice_skill_multimedia_play_video_specific">ฉันอยากดูหนัง</string>
+    <string name="voice_skill_multimedia_play_video_specific1">ฉันอยากดู ปฏิบัติการทะเลแดง</string>
+    <string name="voice_skill_multimedia_listen_radio">วิทยุ</string>
+    <string name="voice_skill_multimedia_listen_radio_general">ฉันอยากฟังวิทยุ</string>
+    <string name="voice_skill_multimedia_listen_radio_specific">เปิดวิทยุ</string>
+    <string name="voice_skill_multimedia_listen_radio_specific1">ฟัง FM</string>
+    <string name="voice_skill_multimedia_listen_audio">เสียง</string>
+    <string name="voice_skill_multimedia_listen_audio_cross_talk">ฉันอยากฟังตลกพูด</string>
+    <string name="voice_skill_multimedia_listen_audio_news">เล่นข่าวบันเทิง</string>
+    <string name="voice_skill_multimedia_listen_audio_news1">ฉันอยากฟังหนังสือนิยายเสียง</string>
+    <string name="voice_skill_multimedia_control_play">ควบคุมการเล่น</string>
+    <string name="voice_skill_multimedia_control_play_previous">ก่อนหน้า/ถัดไป</string>
+    <string name="voice_skill_multimedia_control_play_next">หยุด/เล่น</string>
+    <string name="voice_skill_multimedia_control_play_pause">สุ่มเล่น</string>
+
+    <string name="voice_skill_phone_title">โทรศัพท์</string>
+    <string name="voice_skill_phone_hint"></string>
+    <string name="voice_skill_phone_call">โทรออก</string>
+    <string name="voice_skill_phone_call_general">ฉันต้องการโทร</string>
+    <string name="voice_skill_phone_call_specific">โทรหา #ผู้ติดต่อ#</string>
+    <string name="voice_skill_phone_call_history">โทรไปที่ #หมายเลขโทรศัพท์#</string>
+    <string name="voice_skill_phone_call_answer">โทรหาบริการลูกค้า</string>
+    <string name="voice_skill_phone_call_callback">โทรซ้ำ</string>
+    <string name="voice_skill_phone_redial_callback">โทรกลับ</string>
+    <string name="voice_skill_phone_customer_service">ดูโทรศัพท์</string>
+    <string name="voice_skill_phone_customer_service_call">ดูประวัติการโทร</string>
+    <string name="voice_skill_phone_customer_service_desire">เปิดรายชื่อผู้ติดต่อ</string>
+
+    <string name="voice_skill_air_conditioner_title">เครื่องปรับอากาศ</string>
+    <string name="voice_skill_air_conditioner_hint">พูดว่า "จี๋หู จี๋หู" หรือกดปุ่มเสียงด้านขวาของพวงมาลัย แล้วพูดว่า</string>
+    <string name="voice_skill_air_conditioner_switch">เปิด/ปิด แอร์</string>
+    <string name="voice_skill_air_conditioner_switch_on">เปิดแอร์</string>
+    <string name="voice_skill_air_conditioner_switch_off">ปิดแอร์</string>
+    <string name="voice_skill_air_conditioner_temperature">ปรับอุณหภูมิ</string>
+    <string name="voice_skill_air_conditioner_temperature_set">ตั้งอุณหภูมิแอร์เป็น 26 องศา</string>
+    <string name="voice_skill_air_conditioner_temperature_decrease">ลดอุณหภูมิแอร์</string>
+    <string name="voice_skill_air_conditioner_temperature_passenger_max">ตั้งอุณหภูมิแอร์เป็นสูงสุด</string>
+    <string name="voice_skill_air_conditioner_fan_speed">ความเร็วพัดลม</string>
+    <string name="voice_skill_air_conditioner_fan_speed_set">ตั้งความเร็วพัดลมแอร์เป็นระดับ 2</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease">ลดความเร็วพัดลมแอร์</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease1">ตั้งความเร็วพัดลมแอร์เป็นสูงสุด</string>
+    <string name="voice_skill_air_conditioner_direction">ทิศทางลม</string>
+    <string name="voice_skill_air_conditioner_direction_face">เปิดช่องลมหน้า</string>
+    <string name="voice_skill_air_conditioner_direction_window">เปิดไล่ฝ้ากระจก</string>
+    <string name="voice_skill_air_conditioner_direction_feet">เปิดช่องลมเท้า</string>
+    <string name="voice_skill_air_conditioner_cycle_defrost">ปรับโหมด</string>
+    <string name="voice_skill_air_conditioner_cycle_external">เปิดการหมุนเวียนอากาศภายนอก</string>
+    <string name="voice_skill_air_conditioner_cycle_internal_off">เปิดแอร์</string>
+    <string name="voice_skill_air_conditioner_defrost_front">เปิดไล่ฝ้าด้านหน้า</string>
+
+
+    <string name="voice_skill_vehicle_settings_title">ควบคุมรถ</string>
+    <string name="voice_skill_vehicle_settings_hint"></string>
+    <string name="voice_skill_vehicle_settings_window">ควบคุมหน้าต่าง</string>
+    <string name="voice_skill_vehicle_settings_window_front_open">เปิดหน้าต่าง</string>
+    <string name="voice_skill_vehicle_settings_window_driver_half">ปิดหน้าต่าง</string>
+    <string name="voice_skill_vehicle_settings_mirror">สวิตช์กระจกมองหลัง</string>
+    <string name="voice_skill_vehicle_settings_mirror_close">ปิดกระจกมองหลัง</string>
+    <string name="voice_skill_vehicle_settings_mirror_open">เปิดกระจกมองหลัง</string>
+    <string name="voice_skill_vehicle_settings_volume">ปรับเสียง</string>
+    <string name="voice_skill_vehicle_settings_volume_increase">เพิ่มเสียง</string>
+    <string name="voice_skill_vehicle_settings_volume_navigation_decrease">ลดเสียงนำทาง</string>
+    <string name="voice_skill_vehicle_settings_volume_music_increase">เพิ่มเสียงเพลง</string>
+    <string name="voice_skill_vehicle_settings_brightness">ปรับความสว่าง</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_bright">ลดความสว่างหน้าจอ</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_dark">เพิ่มความสว่างหน้าจอ</string>
+    <string name="voice_skill_vehicle_settings_mode_switch">โหมดมืด/สว่าง</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example">เปลี่ยนเป็นโหมดสว่าง</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example1">เปลี่ยนเป็นโหมดมืด</string>
+
+    <!-- 续航查询 -->
+    <string name="voice_skill_info_range_title">ค้นหา</string>
+    <string name="voice_skill_info_query">สอบถามระยะทาง (รถไฟฟ้า)</string>
+    <string name="voice_skill_info_query1">ตรวจสอบระยะทางที่เหลือ</string>
+    <string name="voice_skill_info_query2">ตรวจสอบแบตเตอรี่ที่เหลือ</string>
+    <!--    <string name="voice_skill_info_query_range">能耗查询（新能源）</string>-->
+    <!--    <string name="voice_skill_info_query_range1">查询小计能耗</string>-->
+    <!--    <string name="voice_skill_info_query_range2">查询累计能耗</string>-->
+    <string name="voice_skill_info_query_battery">สอบถามสภาพอากาศ</string>
+    <string name="voice_skill_info_query_battery1">บอกสภาพอากาศวันนี้ให้หน่อย</string>
+    <string name="voice_skill_info_query_battery2">ดัชนีการล้างรถปักกิ่ง</string>
+
+    <!-- 能耗查询 -->
+    <string name="voice_skill_info_query_energy">การใช้พลังงาน</string>
+    <string name="voice_skill_info_query_energy_trip">ตรวจสอบการใช้พลังงานต่อเที่ยว</string>
+    <string name="voice_skill_info_query_energy_total">ตรวจสอบการใช้พลังงานสะสม</string>
+
+    <!-- 天气查询 -->
+    <string name="voice_skill_weather_query">สอบถามสภาพอากาศ</string>
+    <string name="voice_skill_weather_query_today">บอกสภาพอากาศวันนี้ให้หน่อย</string>
+    <string name="voice_skill_weather_query_rain">วันนี้ฝนจะตกไหม?</string>
+    <string name="voice_skill_weather_query_general">วันนี้เป็นอย่างไรบ้าง?</string>
+    <string name="voice_skill_weather_query_car_wash">ดัชนีการล้างรถวันนี้</string>
+    <string name="voice_skill_weather_query_dress_code">คำแนะนำการแต่งกายเซี่ยงไฮ้</string>
+
+    <string name="user_manual_title">คู่มือผู้ใช้</string>
+    <!-- 用户手册模块的字符串资源 -->
+    <string name="user_manual_section_one_title">ยินดีต้อนรับ</string>
+    <string name="user_manual_section_one_path">N50AS/content/n50ai_om_00.html</string>
+    <string name="user_manual_section_two_title">การใช้งานรถขั้นพื้นฐาน</string>
+    <string name="user_manual_section_two_path">N50AS/content/n50ai_om_0201.html</string>
+    <string name="user_manual_section_three_title">ฟังก์ชันการขับขี่อัจฉริยะ</string>
+    <string name="user_manual_section_three_path">N50AS/content/n50ai_om_040201.html</string>
+    <string name="search_clear">ล้าง</string>
+
+    <!-- 亮点功能 - 分区标题 -->
+    <string name="owner_must_see">ต้องดู</string>
+    <string name="highlight_tips">เคล็ดลับเด่น</string>
+
+    <!-- 亮点功能 - 顶部Banner卡片 -->
+    <string name="highlight_top_cross_screen">การเชื่อมต่อข้ามหน้าจอ</string>
+    <string name="highlight_top_super_chip">ซูเปอร์ชิป</string>
+    <string name="highlight_top_overhead_screen">จอเหนือศีรษะ</string>
+    <string name="highlight_top_smart_assistant">ผู้ช่วยอัจฉริยะ</string>
+
+    <!-- 亮点功能 - 车主必看卡片 -->
+    <string name="highlight_must_see_welcome">ยินดีต้อนรับ</string>
+    <string name="highlight_must_see_exterior">ภายนอกรถ</string>
+    <string name="highlight_must_see_notice">ประกาศผู้ใช้</string>
+    <string name="highlight_must_see_tips">เคล็ดลับ</string>
+    <string name="highlight_must_see_icons">คู่มือไอคอน</string>
+    <string name="highlight_must_see_recycling">การรีไซเคิลและสิ่งแวดล้อม</string>
+</resources>

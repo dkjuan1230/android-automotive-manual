@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/content"
+    android:background="@color/color_voice_main_bg">
+
+    <!-- 返回按钮，放在WebView之后声明，显示在上方层级 -->
+    <ImageView
+        android:id="@+id/iv_back"
+        android:layout_width="@dimen/search_img_back"
+        android:layout_height="@dimen/search_img_back"
+        android:layout_marginStart="@dimen/m64"
+        android:layout_marginTop="@dimen/m36"
+        android:src="@drawable/ic_back"/>
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/m160"
+        android:text="@string/tab_voice_skill"
+        android:layout_marginTop="@dimen/m40"
+        android:textColor="@color/color_voice_skill_category"
+        android:textSize="40px" />
+
+    <!-- 全屏WebView -->
+    <View
+        android:id="@+id/bg_content"
+        android:layout_width="1356px"
+        android:layout_height="match_parent"
+        android:layout_marginTop="152px"
+        android:layout_marginHorizontal="282px"
+        android:background="@drawable/bg_white_radio20"/>
+
+    <!-- 包裹在容器中的WebView -->
+    <com.autolink.manual.view.NoStateWebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:layout_marginLeft="282px"
+        android:layout_marginTop="152px"
+        android:layerType="software"/>
+<!--    <WebView-->
+<!--        android:id="@+id/webView"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:layout_below="@+id/iv_back"-->
+<!--        />-->
+</RelativeLayout>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="horizontal">
+
+    <FrameLayout
+        android:layout_width="@dimen/m1048"
+        android:layout_height="@dimen/m590">
+
+        <VideoView
+            android:id="@+id/videoView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/m152"
+            android:layout_gravity="bottom">
+
+            <ImageView
+                android:id="@+id/playPauseButton"
+                android:layout_width="@dimen/m72"
+                android:layout_height="@dimen/m72"
+                android:layout_centerVertical="true"
+                android:layout_marginLeft="@dimen/m48"
+                android:src="@drawable/media_pause_nol_56" />
+
+            <SeekBar
+                android:id="@+id/seekBar"
+                android:layout_width="@dimen/m760"
+                android:layout_height="@dimen/m8"
+                android:layout_marginLeft="@dimen/m152"
+                android:layout_centerVertical="true"
+                android:progressDrawable="@drawable/seekbar_background"
+                android:thumb="@android:color/transparent" />
+
+            <ImageView
+                android:id="@+id/fullScreenButton"
+                android:layout_width="@dimen/m58"
+                android:layout_height="@dimen/m58"
+                android:layout_marginLeft="@dimen/m944"
+                android:layout_centerVertical="true"
+                android:src="@drawable/common_full_screen_nol_56" />
+
+            <TextView
+                android:id="@+id/tvCurrentTime"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/m32"
+                android:layout_alignStart="@+id/seekBar"
+                android:layout_above="@+id/seekBar"
+                android:text="00:00"
+                android:textColor="#ffffff" />
+
+            <TextView
+                android:id="@+id/tvTotalTime"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/m32"
+                android:layout_alignEnd="@+id/seekBar"
+                android:layout_above="@+id/seekBar"
+                android:text="00:00"
+                android:textColor="#ffffff" />
+        </RelativeLayout>
+    </FrameLayout>
+
+    <ScrollView
+        android:layout_width="@dimen/m696"
+        android:layout_height="@dimen/m494"
+        android:layout_marginLeft="@dimen/m48">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvDetailTitle"
+                android:textSize="48px"
+                android:textStyle="bold"
+                android:textColor="@color/color_voice_skill_category"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/tvDetailDesc"
+                android:layout_marginTop="@dimen/m40"
+                android:textSize="28px"
+                android:textColor="@color/color_voice_skill_category"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

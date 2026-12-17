@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/ll_root"
+    android:clickable="true"
+    android:layoutDirection="ltr"
+    android:background="@color/color_voice_main_bg"
+    android:orientation="horizontal">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvVoiceSkills"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingTop="@dimen/m48"
+        android:paddingLeft="@dimen/m64"
+        android:layout_marginRight="@dimen/m28"
+        android:clickable="true"
+        android:clipToPadding="false"
+        android:scrollbars="vertical"
+        android:scrollbarThumbVertical="@drawable/scrollbar_thumb"
+        android:scrollbarSize="6dp"
+        android:fadeScrollbars="false" />
+</LinearLayout>

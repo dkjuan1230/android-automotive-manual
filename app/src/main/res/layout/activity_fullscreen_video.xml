@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <VideoView
+        android:id="@+id/videoView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- 返回按钮和标题布局 -->
+    <LinearLayout
+        android:id="@+id/titleBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="visible">
+
+        <!-- 返回按钮 -->
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="返回"
+            android:layout_marginLeft="@dimen/m64"
+            android:layout_marginTop="124px"
+            android:src="@drawable/ic_back" />
+
+<!--        <TextView-->
+<!--            android:id="@+id/tvTitle"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="38dp"-->
+<!--            android:gravity="center"-->
+<!--            android:text="向风而行"-->
+<!--            android:textColor="@color/black"-->
+<!--            android:textSize="36sp"-->
+<!--            android:textStyle="bold" />-->
+    </LinearLayout>
+<!--    &lt;!&ndash; 全屏/半屏按钮 &ndash;&gt;-->
+<!--    <ImageButton-->
+<!--        android:id="@+id/fullHalfScreenButton"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_gravity="right|top"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:src="@drawable/video_btn_half" />-->
+
+    <RelativeLayout
+        android:id="@+id/controlsLayout"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/m110"
+        android:layout_gravity="bottom"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="@dimen/m136"
+        android:orientation="horizontal"
+        android:visibility="visible">
+
+        <!-- 上一文件 -->
+        <ImageView
+            android:id="@+id/preButton"
+            android:layout_width="@dimen/m64"
+            android:layout_height="@dimen/m64"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/m64"
+            android:src="@drawable/media_back_nol_64" />
+
+        <!-- 快退按钮 -->
+        <ImageView
+            android:id="@+id/rewindButton"
+            android:layout_width="@dimen/m64"
+            android:layout_height="@dimen/m64"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/m32"
+            android:layout_toRightOf="@+id/preButton"
+            android:src="@drawable/media_rewind_nol_64" />
+
+        <!-- 播放/暂停按钮 -->
+        <ImageView
+            android:id="@+id/playPauseButton"
+            android:layout_width="110px"
+            android:layout_height="110px"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/m32"
+            android:layout_toRightOf="@+id/rewindButton"
+            android:src="@drawable/media_pause_nol_56" />
+
+        <!-- 快进按钮 -->
+        <ImageView
+            android:id="@+id/fastForwardButton"
+            android:layout_width="@dimen/m64"
+            android:layout_height="@dimen/m64"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/m32"
+            android:layout_toRightOf="@+id/playPauseButton"
+            android:src="@drawable/fast_forward_nol_64" />
+
+        <!-- 下一文件 -->
+        <ImageView
+            android:id="@+id/nextButton"
+            android:layout_width="@dimen/m64"
+            android:layout_height="@dimen/m64"
+            android:layout_centerVertical="true"
+            android:layout_marginLeft="@dimen/m32"
+            android:layout_toRightOf="@+id/fastForwardButton"
+            android:src="@drawable/media_next_nol_64" />
+
+        <!-- 视频进度条 -->
+        <SeekBar
+            android:id="@+id/seekBar"
+            android:layout_width="@dimen/m1234"
+            android:layout_height="@dimen/m8"
+            android:layout_gravity="center"
+            android:layout_marginLeft="@dimen/m64"
+            android:layout_centerVertical="true"
+            android:clipToPadding="false"
+            android:splitTrack="false"
+            android:layout_toRightOf="@+id/nextButton"
+            android:progressDrawable="@drawable/seekbar_background"
+            android:thumb="@android:color/transparent" />
+        <!--android:thumb="@drawable/seekbar_thumb"-->
+
+        <TextView
+            android:id="@+id/tvCurrentTime"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/m32"
+            android:text="00:00"
+            android:textColor="#ffffff"
+            android:layout_alignStart="@+id/seekBar"
+            android:layout_above="@+id/seekBar"
+            android:layout_marginBottom="@dimen/m8"
+            android:textSize="@dimen/m24"/>
+
+        <TextView
+            android:id="@+id/tvTotalTime"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/m32"
+            android:text="00:00"
+            android:textColor="#ffffff"
+            android:layout_alignEnd="@+id/seekBar"
+            android:layout_above="@+id/seekBar"
+            android:layout_marginBottom="@dimen/m8"
+            android:textSize="@dimen/m24"/>
+    </RelativeLayout>
+
+<!--    <FrameLayout-->
+<!--        android:id="@+id/fragment_container"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        android:visibility="gone" />-->
+
+</FrameLayout>

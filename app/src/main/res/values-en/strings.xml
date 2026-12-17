@@ -1,0 +1,250 @@
+<resources>
+    <string name="app_name">Owner\'s Guide</string>
+    <string name="tab_recommend">Quick Start</string>
+    <string name="tab_highlight">Key Features</string>
+    <string name="tab_voice_skill">Voice Skills</string>
+    <string name="tab_user_manual">Owner\'s Manual</string>
+    <string name="quick_start_title">Quick Start</string>
+    <string name="quick_start_first_title">Easy Start</string>
+    <string name="quick_start_first_subtitle">Essential Guide for New Car Owners</string>
+    <string name="quick_start_first_description">Get started with your car easily for the first time</string>
+    <string name="quick_start_second_title">Driving Basics</string>
+    <string name="quick_start_second_subtitle">Driving Feature Operation Guide</string>
+    <string name="quick_start_second_description">Comfortable assistance, quick start</string>
+    <string name="quick_start_third_title">In-Car Operation</string>
+    <string name="quick_start_third_subtitle">Basic In-Car Interaction Tutorial</string>
+    <string name="quick_start_third_description">Smooth operation, intelligent experience</string>
+    <string name="text_edit_hint"> Search</string>
+    <string name="text_no_search_app">No related apps</string>
+
+    <!-- Search -->
+    <string name="confirm">Confirm</string>
+    <string name="search">Search</string>
+    <string name="done">Done</string>
+    <string name="clear">Clear All</string>
+    <string name="cancel">Cancel</string>
+    <string name="del_all">Confirm deletion of all historical search records?</string>
+    <string name="no_search_history">No search history</string>
+    <string name="no_search_result">No search result</string>
+    <string name="label_search_history">Search History</string>
+
+    <!-- Highlights -->
+    <string name="highlight_title">Key Features</string>
+
+    <!-- Appearance -->
+    <string name="highlight_appearance_title">Appearance</string>
+    <string name="highlight_appearance_subtitle">Design Inspired by Light</string>
+    <string name="highlight_appearance_description">Naturally dazzling, loved by everyone.</string>
+
+    <!-- Interior -->
+    <string name="highlight_interior_title">Interior</string>
+    <string name="highlight_interior_subtitle">Minimalist Luxury Cabin Design</string>
+    <string name="highlight_interior_description">Pure comfort, restoring the essence of driving</string>
+
+    <!-- Health -->
+    <string name="highlight_health_title">Health</string>
+    <string name="highlight_health_subtitle">Formaldehyde-Free &amp; Benzene-Free Pure Cabin</string>
+    <string name="highlight_health_description">Comprehensive protection for a pure space, family health is the top priority.</string>
+
+    <!-- Space -->
+    <string name="highlight_space_title">Space</string>
+    <string name="highlight_space_subtitle">Luxury Third Space for Families</string>
+    <string name="highlight_space_description">Space dimensions are more than just big, giving you a mobile home.</string>
+
+    <!-- Safety -->
+    <string name="highlight_safety_title">Safety</string>
+    <string name="highlight_safety_subtitle">Extreme Shield Safety Protection System</string>
+    <string name="highlight_safety_description">Armor-level body safety, creating full travel security.</string>
+
+    <!-- Endurance -->
+    <string name="highlight_endurance_title">Endurance</string>
+    <string name="highlight_endurance_subtitle">All-Round Excellent Real-World Range</string>
+    <string name="highlight_endurance_description">Zero anxiety is just the baseline, low consumption and high efficiency let you go further.</string>
+
+    <!-- Guarantee -->
+    <string name="highlight_guarantee_title">Guarantee</string>
+    <string name="highlight_guarantee_subtitle">Premium Manufacturing Quality Assurance</string>
+    <string name="highlight_guarantee_description">BAIC BluePark Magna premium manufacturing system, full protection.</string>
+
+    <!-- Intelligent Driving -->
+    <string name="highlight_intelligent_driving_title">Intelligent Driving</string>
+    <string name="highlight_intelligent_driving_subtitle">Full-Dimensional Perception Advanced Intelligent Driving</string>
+    <string name="highlight_intelligent_driving_description">Efficient perception, double protection.</string>
+
+    <!-- Interaction -->
+    <string name="highlight_interaction_title">Interaction</string>
+    <string name="highlight_interaction_subtitle">Self-Evolving Ecosystem Interaction</string>
+    <string name="highlight_interaction_description">Thousands of words, one click to solve.</string>
+
+    <string name="voice_skill_title">Voice Skills</string>
+
+    <!-- Voice Skills - Wake-Free -->
+    <string name="voice_skill_car_title">Wake-Free</string>
+    <string name="voice_skill_car_hint"></string>
+    <string name="voice_skill_car_destination">Wake-Free Commands</string>
+    <string name="voice_skill_car_destination_tip0">Wake-Free Commands</string>
+<!--    <string name="voice_skill_car_destination_tip1">Return to Home</string>-->
+    <string name="voice_skill_car_destination_tip2">Increase Volume</string>
+    <string name="voice_skill_car_destination_tip3">Decrease Volume</string>
+    <string name="voice_skill_car_destination_tip4">Turn On Sound</string>
+    <string name="voice_skill_car_destination_tip5">Turn Off Sound</string>
+    <string name="voice_skill_car_destination_tip6">Brighten Screen</string>
+    <string name="voice_skill_car_destination_tip7">Dim Screen</string>
+    <string name="voice_skill_car_destination_tip8">Turn Off Screen (Except when instrument is on central control screen)</string>
+
+    <!-- Voice Skills - Navigation -->
+    <string name="voice_skill_navigation_title">Navigation</string>
+    <string name="voice_skill_navigation_hint">Say “Jihu Jihu” or press the right steering wheel voice button, then speak</string>
+    <string name="voice_skill_navigation_destination">Destination</string>
+<!--    <string name="voice_skill_navigation_destination_home">Navigate Home</string>-->
+<!--    <string name="voice_skill_navigation_destination_company">Navigate to Company</string>-->
+    <string name="voice_skill_navigation_destination_tiananmen">I want to go to Tiananmen</string>
+    <string name="voice_skill_navigation_destination_tiananmen1">Navigate to Gas Station</string>
+    <string name="voice_skill_navigation_surrounding_search">Search Nearby</string>
+    <string name="voice_skill_navigation_surrounding_charging_station">Find Nearby Charging Station</string>
+    <string name="voice_skill_navigation_surrounding_parking_lot">Find Nearest Parking Lot</string>
+    <string name="voice_skill_navigation_surrounding_supermarket">Search Nearby Supermarket</string>
+    <string name="voice_skill_navigation_surrounding_car_wash">I want a car wash</string>
+    <string name="voice_skill_navigation_surrounding_charging">I want to charge</string>
+    <string name="voice_skill_navigation_map_operation">Map Operation</string>
+    <string name="voice_skill_navigation_map_open_traffic">Open Traffic Conditions</string>
+    <string name="voice_skill_navigation_map_close_traffic">Close Traffic Conditions</string>
+    <string name="voice_skill_navigation_map_switch_2d">Switch Map to 2D Mode</string>
+    <string name="voice_skill_navigation_map_switch_3d">Switch Map to 3D Mode</string>
+    <string name="voice_skill_navigation_map_switch_howlong">How long until arrival</string>
+
+    <!-- Voice Skills - Multimedia -->
+    <string name="voice_skill_multimedia_title">Multimedia</string>
+    <string name="voice_skill_multimedia_hint"></string>
+    <string name="voice_skill_multimedia_play_music">Music</string>
+    <string name="voice_skill_multimedia_play_music_general">Play Music</string>
+    <string name="voice_skill_multimedia_play_music_desire">I want to listen to music</string>
+    <string name="voice_skill_multimedia_play_music_specific">Play "Seven Mile Fragrance"</string>
+    <string name="voice_skill_multimedia_play_music_artist">Play songs by Andy Lau</string>
+    <string name="voice_skill_multimedia_play_video">Video</string>
+    <string name="voice_skill_multimedia_play_video_general">Play Video</string>
+    <string name="voice_skill_multimedia_play_video_specific">I want to watch a movie</string>
+    <string name="voice_skill_multimedia_play_video_specific1">I want to watch "Operation Red Sea"</string>
+    <string name="voice_skill_multimedia_listen_radio">Radio</string>
+    <string name="voice_skill_multimedia_listen_radio_general">I want to listen to radio</string>
+    <string name="voice_skill_multimedia_listen_radio_specific">Play Radio</string>
+    <string name="voice_skill_multimedia_listen_radio_specific1">Listen to FM</string>
+    <string name="voice_skill_multimedia_listen_audio">Audio Books &amp; Shows</string>
+    <string name="voice_skill_multimedia_listen_audio_cross_talk">I want to listen to cross talk</string>
+    <string name="voice_skill_multimedia_listen_audio_news">Play Entertainment News</string>
+    <string name="voice_skill_multimedia_listen_audio_news1">I want to listen to novels</string>
+    <string name="voice_skill_multimedia_control_play">Playback Control</string>
+    <string name="voice_skill_multimedia_control_play_previous">Previous / Next</string>
+    <string name="voice_skill_multimedia_control_play_next">Pause / Play</string>
+    <string name="voice_skill_multimedia_control_play_pause">Shuffle Play</string>
+
+    <!-- Voice Skills - Phone -->
+    <string name="voice_skill_phone_title">Phone</string>
+    <string name="voice_skill_phone_hint"></string>
+    <string name="voice_skill_phone_call">Make a Call</string>
+    <string name="voice_skill_phone_call_general">I want to make a call</string>
+    <string name="voice_skill_phone_call_specific">Call #Contact#</string>
+    <string name="voice_skill_phone_call_history">Call #Phone Number#</string>
+    <string name="voice_skill_phone_call_answer">Call Customer Service</string>
+    <string name="voice_skill_phone_call_callback">Redial Last Call</string>
+    <string name="voice_skill_phone_redial_callback">Callback Last Call</string>
+    <string name="voice_skill_phone_customer_service">View Phone</string>
+    <string name="voice_skill_phone_customer_service_call">View Call History</string>
+    <string name="voice_skill_phone_customer_service_desire">Open Contacts</string>
+
+    <!-- Voice Skills - Air Conditioner -->
+    <string name="voice_skill_air_conditioner_title">Air Conditioner</string>
+    <string name="voice_skill_air_conditioner_hint">Say “Jihu Jihu” or press the right steering wheel voice button, then speak</string>
+    <string name="voice_skill_air_conditioner_switch">Air Conditioner Switch</string>
+    <string name="voice_skill_air_conditioner_switch_on">Turn On Air Conditioner</string>
+    <string name="voice_skill_air_conditioner_switch_off">Turn Off Air Conditioner</string>
+    <string name="voice_skill_air_conditioner_temperature">Temperature Adjustment</string>
+    <string name="voice_skill_air_conditioner_temperature_set">Set Air Conditioner Temperature to 26°C</string>
+    <string name="voice_skill_air_conditioner_temperature_decrease">Lower Air Conditioner Temperature</string>
+    <string name="voice_skill_air_conditioner_temperature_passenger_max">Set Air Conditioner Temperature to Maximum</string>
+    <string name="voice_skill_air_conditioner_fan_speed">Fan Speed Adjustment</string>
+    <string name="voice_skill_air_conditioner_fan_speed_set">Set Air Conditioner Fan Speed to Level 2</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease">Decrease Air Conditioner Fan Speed</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease1">Set Air Conditioner Fan Speed to Maximum</string>
+    <string name="voice_skill_air_conditioner_direction">Airflow Direction</string>
+    <string name="voice_skill_air_conditioner_direction_face">Turn On Air Conditioner for Face</string>
+    <string name="voice_skill_air_conditioner_direction_window">Turn On Air Conditioner for Window</string>
+    <string name="voice_skill_air_conditioner_direction_feet">Turn On Air Conditioner for Feet</string>
+    <string name="voice_skill_air_conditioner_cycle_defrost">Mode Adjustment</string>
+    <string name="voice_skill_air_conditioner_cycle_external">Turn On External Circulation</string>
+    <string name="voice_skill_air_conditioner_cycle_internal_off">Turn On AC</string>
+    <string name="voice_skill_air_conditioner_defrost_front">Turn On Front Defrost</string>
+
+    <!-- Voice Skills - Vehicle Settings -->
+    <string name="voice_skill_vehicle_settings_title">Vehicle Control</string>
+    <string name="voice_skill_vehicle_settings_hint"></string>
+    <string name="voice_skill_vehicle_settings_window">Window Switch</string>
+    <string name="voice_skill_vehicle_settings_window_front_open">Open Window</string>
+    <string name="voice_skill_vehicle_settings_window_driver_half">Close Window</string>
+<!--    <string name="voice_skill_vehicle_settings_mirror">Mirror Switch</string>-->
+<!--    <string name="voice_skill_vehicle_settings_mirror_close">Mirror Off</string>-->
+<!--    <string name="voice_skill_vehicle_settings_mirror_open">Mirror On</string>-->
+    <string name="voice_skill_vehicle_settings_volume">Volume Adjustment</string>
+    <string name="voice_skill_vehicle_settings_volume_increase">Increase Volume</string>
+    <string name="voice_skill_vehicle_settings_volume_navigation_decrease">Decrease Navigation Volume</string>
+    <string name="voice_skill_vehicle_settings_volume_music_increase">Increase Music Volume</string>
+    <string name="voice_skill_vehicle_settings_brightness">Brightness Adjustment</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_bright">Dim the Screen</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_dark">Increase Screen Brightness</string>
+    <string name="voice_skill_vehicle_settings_mode_switch">Light/Dark Mode Switch</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example">Switch to Light Mode</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example1">Turn On Dark Mode</string>
+
+    <!-- Range Query -->
+    <string name="voice_skill_info_range_title">Query</string>
+    <string name="voice_skill_info_query">Range Query (New Energy)</string>
+    <string name="voice_skill_info_query1">Query Remaining Range</string>
+    <string name="voice_skill_info_query2">Query Remaining Battery Level</string>
+    <!--    <string name="voice_skill_info_query_range">Energy Consumption Query (New Energy)</string>-->
+    <!--    <string name="voice_skill_info_query_range1">Query Trip Energy Consumption</string>-->
+    <!--    <string name="voice_skill_info_query_range2">Query Total Energy Consumption</string>-->
+    <string name="voice_skill_info_query_battery">Weather Query</string>
+    <string name="voice_skill_info_query_battery1">Announce Today\'s Weather</string>
+    <string name="voice_skill_info_query_battery2">Beijing\'s Car Wash Index</string>
+
+    <!-- Energy Consumption Query -->
+    <string name="voice_skill_info_query_energy">Energy Consumption Query</string>
+    <string name="voice_skill_info_query_energy_trip">Query Trip Energy Consumption</string>
+    <string name="voice_skill_info_query_energy_total">Query Total Energy Consumption</string>
+
+    <!-- Weather Query -->
+    <string name="voice_skill_weather_query">Weather Query</string>
+    <string name="voice_skill_weather_query_today">Announce Today\'s Weather</string>
+    <string name="voice_skill_weather_query_rain">Is it going to rain today?</string>
+    <string name="voice_skill_weather_query_general">How\'s the weather today?</string>
+    <string name="voice_skill_weather_query_car_wash">Today\'s Car Wash Index</string>
+    <string name="voice_skill_weather_query_dress_code">Shanghai\'s Dressing Index</string>
+
+    <string name="user_manual_title">Owner\'s Manual</string>
+    <!-- User Manual -->
+    <string name="user_manual_section_one_title">Welcome</string>
+    <string name="user_manual_section_one_path">N50AS/content/n50ai_om_00.html</string>
+    <string name="user_manual_section_two_title">Basic Vehicle Operations</string>
+    <string name="user_manual_section_two_path">N50AS/content/n50ai_om_0201.html</string>
+    <string name="user_manual_section_three_title">Intelligent Driving Features</string>
+    <string name="user_manual_section_three_path">N50AS/content/n50ai_om_040201.html</string>
+    <string name="search_clear">Clear</string>
+
+<!--    &lt;!&ndash; 亮点功能 - 分区标题 &ndash;&gt;-->
+<!--    <string name="owner_must_see">Must See</string>-->
+<!--    <string name="highlight_tips">Highlight Tips</string>-->
+
+<!--    &lt;!&ndash; 亮点功能 - 顶部Banner卡片 &ndash;&gt;-->
+<!--    <string name="highlight_top_cross_screen">Cross-Screen Connect</string>-->
+<!--    <string name="highlight_top_super_chip">Super Chip</string>-->
+<!--    <string name="highlight_top_overhead_screen">Overhead Screen</string>-->
+<!--    <string name="highlight_top_smart_assistant">Smart Assistant</string>-->
+
+<!--    &lt;!&ndash; 亮点功能 - 车主必看卡片 &ndash;&gt;-->
+<!--    <string name="highlight_must_see_welcome">Welcome</string>-->
+<!--    <string name="highlight_must_see_exterior">Vehicle Exterior</string>-->
+<!--    <string name="highlight_must_see_notice">User Notice</string>-->
+<!--    <string name="highlight_must_see_tips">Tips</string>-->
+<!--    <string name="highlight_must_see_icons">Icon Guide</string>-->
+<!--    <string name="highlight_must_see_recycling">Recycling Environment</string>-->
+</resources>

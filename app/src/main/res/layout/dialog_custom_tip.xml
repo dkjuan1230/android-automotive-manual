@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dialog_root"
+    android:layout_width="@dimen/dialog_panel_w"
+    android:layout_height="@dimen/dialog_panel_h"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_margin="20dp"
+    android:background="@drawable/dialogr_backgroud">
+
+    <TextView
+        android:id="@+id/tv_message"
+        android:layout_width="488px"
+        android:layout_height="120px"
+        android:text="确认删除所有历史搜索记录？"
+        android:textSize="22px"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:textColor="@color/dialogTxtContent" />
+
+    <LinearLayout
+        android:id="@+id/btn_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="26px">
+
+        <Button
+            android:id="@+id/btn_left"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="@dimen/dialog_button_w"
+            android:layout_height="@dimen/dialog_button_h"
+            android:textSize="22px"
+            android:text="@string/confirm"
+            android:background="@drawable/dialogr_left"
+            android:layout_marginEnd="40px"
+            android:textAllCaps="false"
+            android:textColor="@color/dialogTxtLeft" />
+
+        <Button
+            android:id="@+id/btn_right"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="@dimen/dialog_button_w"
+            android:layout_height="@dimen/dialog_button_h"
+            android:textSize="22px"
+            android:background="@drawable/dialogr_right"
+            android:text="@string/cancel"
+            android:textAllCaps="false"
+            android:textColor="@color/dialogTxtRight" />
+    </LinearLayout>
+</LinearLayout>

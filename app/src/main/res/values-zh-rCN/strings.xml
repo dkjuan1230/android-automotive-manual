@@ -1,0 +1,232 @@
+<resources>
+    <string name="app_name">车主指南</string>
+    <string name="tab_recommend">快速上手</string>
+    <string name="tab_highlight">亮点功能</string>
+    <string name="tab_voice_skill">语音技能</string>
+    <string name="tab_user_manual">用户手册</string>
+    <string name="quick_start_title">快速上手</string>
+    <string name="quick_start_first_title">轻松上手</string>
+    <string name="quick_start_first_subtitle">新车购入必备指引</string>
+    <string name="quick_start_first_description">首次用车，轻松上手</string>
+    <string name="quick_start_second_title">驾驶入门</string>
+    <string name="quick_start_second_subtitle">驾驶功能操作指南</string>
+    <string name="quick_start_second_description">舒服辅助，快速入门</string>
+    <string name="quick_start_third_title">车机操作</string>
+    <string name="quick_start_third_subtitle">车机交互基础教程</string>
+    <string name="quick_start_third_description">丝滑操作，智能体验</string>
+    <string name="text_edit_hint">  搜索关键字</string>
+    <string name="text_no_search_app">暂无相关应用</string>
+
+    <!--搜索-->
+    <string name="confirm">确定</string>
+    <string name="search">搜索</string>
+    <string name="done">完成</string>
+    <string name="clear">一键清空</string>
+    <string name="cancel">取消</string>
+    <string name="del_all">确认删除所有历史搜索记录？</string>
+    <string name="no_search_history">无搜索记录</string>
+    <string name="no_search_result">暂无搜索结果</string>
+    <string name="label_search_history">搜索历史</string>
+
+    <!-- 亮点功能标题 -->
+    <string name="highlight_title">亮点功能</string>
+
+    <!-- 其他模块的字符串资源也可以添加 -->
+    <!-- 外观 -->
+    <string name="highlight_appearance_title">外观</string>
+    <string name="highlight_appearance_subtitle">向光而行造型设计</string>
+    <string name="highlight_appearance_description">自然生来的闪耀，吸引所有人的喜爱。</string>
+
+    <!-- 内饰 -->
+    <string name="highlight_interior_title">内饰</string>
+    <string name="highlight_interior_subtitle">简约轻奢座舱设计</string>
+    <string name="highlight_interior_description">用纯粹的舒适，还原驾驭的本质</string>
+
+    <!-- 健康 -->
+    <string name="highlight_health_title">健康</string>
+    <string name="highlight_health_subtitle">零醛零苯纯净座舱</string>
+    <string name="highlight_health_description">多维防护诠释纯净空间，家人健康才是第一要义。</string>
+
+    <!-- 空间 -->
+    <string name="highlight_space_title">空间</string>
+    <string name="highlight_space_subtitle">家庭奢享第三空间</string>
+    <string name="highlight_space_description">空间尺寸岂止于大，给你一个移动的家。</string>
+
+    <!-- 安全 -->
+    <string name="highlight_safety_title">安全</string>
+    <string name="highlight_safety_subtitle">极盾安全守护体系</string>
+    <string name="highlight_safety_description">铠甲级车身安全，造就满分出行安全感。</string>
+
+    <!-- 续航 -->
+    <string name="highlight_endurance_title">续航</string>
+    <string name="highlight_endurance_subtitle">全域兼优真实续航</string>
+    <string name="highlight_endurance_description">零焦虑只是底线，低耗高能才能走得更远。</string>
+
+    <!-- 保障 -->
+    <string name="highlight_guarantee_title">保障</string>
+    <string name="highlight_guarantee_subtitle">高端智造品质保障</string>
+    <string name="highlight_guarantee_description">蓝谷麦格纳高端智造体系，全优保障。</string>
+
+    <!-- 智驾 -->
+    <string name="highlight_intelligent_driving_title">智驾</string>
+    <string name="highlight_intelligent_driving_subtitle">全维感知精锐智驾</string>
+    <string name="highlight_intelligent_driving_description">感知搞笑，守护加倍。</string>
+
+    <!-- 交互 -->
+    <string name="highlight_interaction_title">交互</string>
+    <string name="highlight_interaction_subtitle">自我进化生态交互</string>
+    <string name="highlight_interaction_description">千言无语，一键搞定。</string>
+
+    <string name="voice_skill_title">语音技能</string>
+
+    <!-- 语音技巧模块的字符串资源 -->
+    <string name="voice_skill_car_title">免唤醒</string>
+    <string name="voice_skill_car_hint"></string>
+    <string name="voice_skill_car_destination">免唤醒指令</string>
+    <string name="voice_skill_car_destination_tip0">免唤醒指令</string>
+<!--<string name="voice_skill_car_destination_tip1">返回主页</string>-->
+    <string name="voice_skill_car_destination_tip2">增大音量</string>
+    <string name="voice_skill_car_destination_tip3">减小音量</string>
+    <string name="voice_skill_car_destination_tip4">打开声音</string>
+    <string name="voice_skill_car_destination_tip5">关闭声音</string>
+    <string name="voice_skill_car_destination_tip6">调亮屏幕</string>
+    <string name="voice_skill_car_destination_tip7">调暗屏幕</string>
+    <string name="voice_skill_car_destination_tip8">关闭屏幕（除仪表在中控屏情况）</string>
+
+    <!-- 语音技巧模块的字符串资源 -->
+    <string name="voice_skill_navigation_title">导航</string>
+    <string name="voice_skill_navigation_hint">呼唤“极狐极狐”或按方向盘右侧的语音键，接着说</string>
+    <string name="voice_skill_navigation_destination">目的地</string>
+<!--    <string name="voice_skill_navigation_destination_home">导航回家</string>-->
+<!--    <string name="voice_skill_navigation_destination_company">导航去公司</string>-->
+    <string name="voice_skill_navigation_destination_tiananmen">我要去天安门</string>
+    <string name="voice_skill_navigation_destination_tiananmen1">导航去加油站</string>
+<!--    <string name="voice_skill_navigation_destination_tiananmen2">查询当前位置</string>-->
+    <string name="voice_skill_navigation_surrounding_search">周边搜索</string>
+    <string name="voice_skill_navigation_surrounding_charging_station">找附近的充电站</string>
+    <string name="voice_skill_navigation_surrounding_parking_lot">找最近的停车场</string>
+    <string name="voice_skill_navigation_surrounding_supermarket">搜周边的超市</string>
+    <string name="voice_skill_navigation_surrounding_car_wash">我要洗车</string>
+    <string name="voice_skill_navigation_surrounding_charging">我要充电</string>
+    <string name="voice_skill_navigation_map_operation">地图操作</string>
+    <string name="voice_skill_navigation_map_open_traffic">打开路况</string>
+    <string name="voice_skill_navigation_map_close_traffic">关闭路况</string>
+    <string name="voice_skill_navigation_map_switch_2d">地图切换2D模式</string>
+    <string name="voice_skill_navigation_map_switch_3d">地图切换3D模式</string>
+    <string name="voice_skill_navigation_map_switch_howlong">还有多久到</string>
+
+    <string name="voice_skill_multimedia_title">媒体</string>
+    <string name="voice_skill_multimedia_hint"></string>
+    <string name="voice_skill_multimedia_play_music">音乐</string>
+    <string name="voice_skill_multimedia_play_music_general">播放音乐</string>
+    <string name="voice_skill_multimedia_play_music_desire">我想听歌</string>
+    <string name="voice_skill_multimedia_play_music_specific">播放七里香</string>
+    <string name="voice_skill_multimedia_play_music_artist">播放刘德华的歌</string>
+    <string name="voice_skill_multimedia_play_video">视频</string>
+    <string name="voice_skill_multimedia_play_video_general">播放视频</string>
+    <string name="voice_skill_multimedia_play_video_specific">我想看电影</string>
+    <string name="voice_skill_multimedia_play_video_specific1">我想看红海行动</string>
+    <string name="voice_skill_multimedia_listen_radio">广播</string>
+    <string name="voice_skill_multimedia_listen_radio_general">我想听广播</string>
+    <string name="voice_skill_multimedia_listen_radio_specific">播放收音机</string>
+    <string name="voice_skill_multimedia_listen_radio_specific1">收听FM</string>
+    <string name="voice_skill_multimedia_listen_audio">有声</string>
+    <string name="voice_skill_multimedia_listen_audio_cross_talk">我想听相声</string>
+    <string name="voice_skill_multimedia_listen_audio_news">播放娱乐新闻</string>
+    <string name="voice_skill_multimedia_listen_audio_news1">我想听小说</string>
+    <string name="voice_skill_multimedia_control_play">播控</string>
+    <string name="voice_skill_multimedia_control_play_previous">上一首/下一首</string>
+    <string name="voice_skill_multimedia_control_play_next">暂停/播放</string>
+    <string name="voice_skill_multimedia_control_play_pause">随机播放</string>
+
+    <string name="voice_skill_phone_title">电话</string>
+    <string name="voice_skill_phone_hint"></string>
+    <string name="voice_skill_phone_call">拨打电话</string>
+    <string name="voice_skill_phone_call_general">我想打电话</string>
+    <string name="voice_skill_phone_call_specific">打电话给#联系人#</string>
+    <string name="voice_skill_phone_call_history">打电话给#电话号码#</string>
+    <string name="voice_skill_phone_call_answer">拨打客服电话</string>
+    <string name="voice_skill_phone_call_callback">重拨电话</string>
+    <string name="voice_skill_phone_redial_callback">回拨电话</string>
+    <string name="voice_skill_phone_customer_service">查看电话</string>
+    <string name="voice_skill_phone_customer_service_call">查看通话记录</string>
+    <string name="voice_skill_phone_customer_service_desire">打开通讯录</string>
+
+    <string name="voice_skill_air_conditioner_title">空调</string>
+    <string name="voice_skill_air_conditioner_hint">呼唤“极狐极狐”或按方向盘右侧的语音键，接着说</string>
+    <string name="voice_skill_air_conditioner_switch">空调开关</string>
+    <string name="voice_skill_air_conditioner_switch_on">打开空调</string>
+    <string name="voice_skill_air_conditioner_switch_off">关闭空调</string>
+    <string name="voice_skill_air_conditioner_temperature">温度调节</string>
+    <string name="voice_skill_air_conditioner_temperature_set">空调温度调到26度</string>
+    <string name="voice_skill_air_conditioner_temperature_decrease">空调温度调低</string>
+    <string name="voice_skill_air_conditioner_temperature_passenger_max">空调温度调到最高</string>
+    <string name="voice_skill_air_conditioner_fan_speed">风量调节</string>
+    <string name="voice_skill_air_conditioner_fan_speed_set">空调风量调到2档</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease">空调风量小一点</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease1">空调风量调到最大</string>
+    <string name="voice_skill_air_conditioner_direction">风向调节</string>
+    <string name="voice_skill_air_conditioner_direction_face">打开空调吹脸</string>
+    <string name="voice_skill_air_conditioner_direction_window">打开空调吹窗</string>
+    <string name="voice_skill_air_conditioner_direction_feet">打开空调吹脚</string>
+    <string name="voice_skill_air_conditioner_cycle_defrost">模式调节</string>
+    <string name="voice_skill_air_conditioner_cycle_external">打开外循环</string>
+    <string name="voice_skill_air_conditioner_cycle_internal_off">打开AC</string>
+    <string name="voice_skill_air_conditioner_defrost_front">打开前除霜</string>
+
+
+    <string name="voice_skill_vehicle_settings_title">车控</string>
+    <string name="voice_skill_vehicle_settings_hint"></string>
+    <string name="voice_skill_vehicle_settings_window">车窗开关</string>
+    <string name="voice_skill_vehicle_settings_window_front_open">打开车窗</string>
+    <string name="voice_skill_vehicle_settings_window_driver_half">关闭车窗</string>
+<!--<string name="voice_skill_vehicle_settings_mirror">后视镜开关</string>-->
+<!--<string name="voice_skill_vehicle_settings_mirror_close">后视镜关闭</string>-->
+<!--<string name="voice_skill_vehicle_settings_mirror_open">打开后视镜</string>-->
+    <string name="voice_skill_vehicle_settings_volume">音量调节</string>
+    <string name="voice_skill_vehicle_settings_volume_increase">声音大一点</string>
+    <string name="voice_skill_vehicle_settings_volume_navigation_decrease">导航声音小一点</string>
+    <string name="voice_skill_vehicle_settings_volume_music_increase">音乐大声点</string>
+    <string name="voice_skill_vehicle_settings_brightness">亮度调节</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_bright">屏幕调暗</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_dark">屏幕亮度调高</string>
+    <string name="voice_skill_vehicle_settings_mode_switch">深浅模式切换</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example">切换浅色模式</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example1">打开深色模式</string>
+
+    <!-- 续航查询 -->
+    <string name="voice_skill_info_range_title">查询</string>
+    <string name="voice_skill_info_query">续航查询（新能源）</string>
+    <string name="voice_skill_info_query1">查询续航里程</string>
+    <string name="voice_skill_info_query2">查询剩余电量</string>
+<!--    <string name="voice_skill_info_query_range">能耗查询（新能源）</string>-->
+<!--    <string name="voice_skill_info_query_range1">查询小计能耗</string>-->
+<!--    <string name="voice_skill_info_query_range2">查询累计能耗</string>-->
+    <string name="voice_skill_info_query_battery">天气查询</string>
+    <string name="voice_skill_info_query_battery1">播报一下今天的天气</string>
+    <string name="voice_skill_info_query_battery2">北京的洗车指数</string>
+
+    <!-- 能耗查询 -->
+    <string name="voice_skill_info_query_energy">能耗查询（新能源）</string>
+    <string name="voice_skill_info_query_energy_trip">查询小计能耗</string>
+    <string name="voice_skill_info_query_energy_total">查询累计能耗</string>
+
+    <!-- 天气查询 -->
+    <string name="voice_skill_weather_query">天气查询</string>
+    <string name="voice_skill_weather_query_today">播报一下今天的天气</string>
+    <string name="voice_skill_weather_query_rain">今天有雨吗</string>
+    <string name="voice_skill_weather_query_general">今天咋样</string>
+    <string name="voice_skill_weather_query_car_wash">今天的洗车指数</string>
+    <string name="voice_skill_weather_query_dress_code">上海的穿衣指数</string>
+
+    <string name="user_manual_title">用户手册</string>
+    <!-- 用户手册模块的字符串资源 -->
+    <string name="user_manual_section_one_title">欢迎使用</string>
+    <string name="user_manual_section_one_path">N50AS/content/n50ai_om_00.html</string>
+    <string name="user_manual_section_two_title">车辆基本操作</string>
+    <string name="user_manual_section_two_path">N50AS/content/n50ai_om_0201.html</string>
+    <string name="user_manual_section_three_title">智能驾驶功能</string>
+    <string name="user_manual_section_three_path">N50AS/content/n50ai_om_040201.html</string>
+    <string name="search_clear">清空</string>
+
+</resources>

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="ltr"
+    android:background="@color/bg_main_color">
+
+    <ImageView
+        android:id="@+id/iv_back"
+        android:layout_width="@dimen/search_img_back"
+        android:layout_height="@dimen/search_img_back"
+        android:layout_marginLeft="@dimen/m64"
+        android:layout_marginTop="@dimen/m36"
+        android:src="@drawable/ic_back"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/bg_search_box"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/m80"
+        android:layout_marginLeft="@dimen/m32"
+        android:layout_marginRight="@dimen/m64"
+        android:background="@drawable/bg_white_radio8"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_back"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toRightOf="@+id/iv_back"
+        app:layout_constraintTop_toTopOf="@+id/iv_back" />
+
+    <ImageView
+        android:id="@+id/iv_search_icon"
+        android:layout_width="@dimen/search_img_back"
+        android:layout_height="@dimen/search_img_back"
+        android:layout_marginLeft="@dimen/m32"
+        android:src="@drawable/btn_search_n"
+        app:layout_constraintBottom_toBottomOf="@+id/bg_search_box"
+        app:layout_constraintLeft_toLeftOf="@+id/bg_search_box"
+        app:layout_constraintTop_toTopOf="@+id/bg_search_box" />
+
+    <EditText
+        android:id="@+id/et_search_word"
+        android:layout_width="0px"
+        android:layout_height="@dimen/m80"
+        android:layout_marginLeft="@dimen/m10"
+        android:background="@color/transparent"
+        android:contentDescription="搜索"
+        android:ellipsize="end"
+        android:gravity="center_vertical|start"
+        android:textDirection="locale"
+        android:hint="@string/text_edit_hint"
+        android:imeOptions="actionSearch"
+        android:maxLines="1"
+        android:paddingRight="@dimen/m75"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:textColor="@color/text_main_black"
+        android:textColorHint="@color/text_light_gray_color"
+        android:textCursorDrawable="@drawable/bg_search_box_line"
+        android:textSize="@dimen/m26"
+        app:layout_constraintBottom_toBottomOf="@+id/bg_search_box"
+        app:layout_constraintRight_toRightOf="@+id/bg_search_box"
+        app:layout_constraintLeft_toRightOf="@+id/iv_search_icon"
+        app:layout_constraintTop_toTopOf="@+id/bg_search_box" />
+
+    <!-- 搜索历史区域 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/search_history_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginLeft="@dimen/m64"
+        android:layout_marginTop="@dimen/m21"
+        android:layout_marginRight="@dimen/m64"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@+id/search_result_container"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent">
+
+    <!--&lt;!&ndash; 搜索历史标题 &ndash;&gt;
+        <include
+            android:id="@+id/include_history_title"
+            layout="@layout/item_history_delete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />-->
+
+        <TextView
+            android:id="@+id/tv_history"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/m14"
+            android:text="@string/label_search_history"
+            android:textColor="@color/text_search_history"
+            android:textSize="@dimen/m32"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/iv_delete"
+            android:layout_width="@dimen/search_img_del"
+            android:layout_height="@dimen/search_img_del"
+            android:layout_marginVertical="@dimen/m6"
+            android:src="@drawable/ic_delete"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- 搜索历史列表 - 与标题在同一水平行，通过适配器控制布局 -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_history_list"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/m10"
+            android:layoutDirection="ltr"
+            android:nestedScrollingEnabled="false"
+            android:overScrollMode="never"
+            app:layout_constraintTop_toBottomOf="@+id/iv_delete"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/search_result_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/m20"
+        android:maxHeight="320px"
+        android:background="@drawable/bg_white_radio8"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="@+id/bg_search_box"
+        app:layout_constraintStart_toStartOf="@+id/bg_search_box"
+        app:layout_constraintTop_toBottomOf="@+id/bg_search_box">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_search_result"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:nestedScrollingEnabled="false"
+            android:overScrollMode="never"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <!--    <androidx.recyclerview.widget.RecyclerView-->
+    <!--        android:id="@+id/rv_search_result"-->
+    <!--        android:layout_width="0dp"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_marginTop="@dimen/m50"-->
+    <!--        android:visibility="gone"-->
+    <!--        app:layout_constraintEnd_toEndOf="@+id/bg_search_box"-->
+    <!--        app:layout_constraintStart_toStartOf="@+id/bg_search_box"-->
+    <!--        app:layout_constraintTop_toBottomOf="@+id/bg_search_box" />-->
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_no_search_app"
+        android:layout_width="match_parent"
+        android:layout_height="0px"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/m80"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <ImageView
+            android:id="@+id/img_no_result"
+            android:layout_width="@dimen/img_no_result_size"
+            android:layout_height="@dimen/img_no_result_size"
+            android:src="@drawable/img_no_search_result"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_empty_data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="无搜索结果"
+            android:textColor="@color/text_main_black"
+            android:textSize="@dimen/txt_no_result_size"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/img_no_result" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

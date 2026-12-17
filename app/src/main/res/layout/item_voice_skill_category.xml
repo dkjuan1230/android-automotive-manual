@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="@dimen/voice_skill_bg_width"
+    android:layout_height="@dimen/voice_skill_bg_height"
+    android:layout_marginRight="@dimen/voice_skill_bg_margin_right"
+    android:layout_marginBottom="@dimen/voice_skill_bg_margin_bottom"
+    android:layoutDirection="ltr"
+    >
+
+    <!-- 背景图片 -->
+    <ImageView
+        android:id="@+id/iv_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_white_radio20" />
+
+    <ImageView
+        android:id="@+id/iv_category_icon"
+        android:layout_width="@dimen/voice_skill_image_size"
+        android:layout_height="@dimen/voice_skill_image_size"
+        android:scaleType="centerCrop"
+        android:layout_margin="32px" />
+
+    <!-- 文字内容区域 -->
+    <LinearLayout
+        android:id="@+id/ll_text_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/iv_category_icon"
+        android:layout_marginTop="32px"
+        android:orientation="vertical">
+
+        <!-- 主标题 -->
+        <TextView
+            android:id="@+id/tv_category_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="多媒体"
+            android:textColor="@color/color_voice_skill_category"
+            android:textSize="32px"
+            android:textStyle="bold" />
+
+        <!-- 命令示例 -->
+        <TextView
+            android:id="@+id/tv_commands"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="left"
+            android:text="“导航回家”\n“导航去公司”"
+            android:textColor="@color/color_voice_skill_commands"
+            android:textSize="28px"
+            android:lineSpacingExtra="24px"
+            android:layout_marginTop="32px"
+            tools:ignore="RtlHardcoded" />
+    </LinearLayout>
+</RelativeLayout>

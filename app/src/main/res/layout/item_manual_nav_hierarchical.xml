@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/list_item_height"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="@dimen/m16"
+        android:clickable="false"
+        android:focusable="false">
+
+        <!--&lt;!&ndash;分类logo&ndash;&gt;
+        <ImageView
+            android:id="@+id/iv_logo"
+            android:layout_width="@dimen/list_item_image_size"
+            android:layout_height="@dimen/list_item_image_size"
+            android:src="@drawable/ic_list_item"
+            android:layout_marginLeft="@dimen/m16"
+            android:scaleType="centerInside" />-->
+        <!-- 导航项标题 -->
+        <TextView
+            android:id="@+id/tvManualSection"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textSize="@dimen/m32"
+            android:textColor="@color/text_main_black"
+            android:layout_marginStart="@dimen/m16"
+            android:gravity="start"
+            android:maxLines="2"
+            tools:text="高德地图" />
+
+        <ImageView
+            android:id="@+id/ivExpandIcon"
+            android:layout_width="@dimen/list_item_image_size"
+            android:layout_height="@dimen/list_item_image_size"
+            android:layout_centerVertical="true"
+            android:layout_margin="@dimen/m16"
+            android:src="@drawable/expandable_selector"
+            android:scaleType="centerInside" />
+    </LinearLayout>
+
+    <!-- 分隔线 -->
+<!--    <View-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="1dp"-->
+<!--        android:background="@color/text_blue_color" />-->
+</LinearLayout>

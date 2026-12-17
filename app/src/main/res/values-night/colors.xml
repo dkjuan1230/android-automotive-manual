@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_statue_bar">#000000</color>
+    <color name="window_background_color">#121212</color>
+    <color name="transparent">#00000000</color>
+    <color name="text_main_black">#FFFFFF</color>
+    <color name="text_search_history">#99FFFFFF</color>
+    <color name="text_main_white">#FBFFFF</color>
+    <color name="item_search_result">#30353B</color>
+    <color name="text_blue_color">#017BFF</color>
+    <color name="text_gray_color">#80FBFFFE</color>
+    <color name="text_light_gray_color">#80FBFFFE</color>
+    <color name="dialog_uninstll_bg_color">#30353B</color>
+    <color name="dialog_uninstll_txt_color">#FFFFFF</color>
+    <color name="bg_main_color">#FF131519</color>
+    <color name="bg_main_web_color">#000000</color>
+    <color name="color_base">#0075FF</color>
+    <color name="color_devider_line">#313131</color>
+    <color name="text_unselect">#99FFFFFF</color>
+    <color name="text_select">#017BFF</color>
+
+    <!--进度条颜色-->
+    <color name="color_bg_seekbar">#4d000000</color>
+    <color name="color_front_seekbar">#017BFF</color>
+
+    <color name="color_voice_skill_category">#FFFFFF</color>
+    <color name="color_voice_skill_commands">#99FFFFFF</color>
+    <color name="color_voice_main_bg">#000000</color>
+
+    <color name="gray_100">#30353B</color>
+    <color name="gray_200">#4A4F58</color>
+    <color name="gray">#787E88</color>
+    <color name="manual_nav_text">#FFFFFF</color>
+
+    <color name="white_black">#1AFFFFFF</color>
+    <color name="white_black_search">#FFFFFF</color>
+    <color name="dialogTxtContent">#FFFFFF</color>
+    <color name="dialogTxtLeft">#FFFFFF</color>
+    <color name="dialogTxtRight">#FFFFFF</color>
+    <color name="dialogBgPanel">#292A34</color>
+    <color name="dialogBgBtnLeft">#4A6DF9</color>
+    <color name="dialogBgBtnRight">#36394D</color>
+    <color name="dialogBgLeft">#4A6DF9</color>
+    <color name="dialogBgRight">#36394D</color>
+
+</resources>

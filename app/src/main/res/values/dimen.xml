@@ -1,0 +1,218 @@
+<resources>
+
+    <!--首页-->
+    <!--topbar-->
+    <dimen name="top_bar_width">1920px</dimen>
+    <dimen name="top_bar_height">104px</dimen>
+    <dimen name="top_label_width">480px</dimen>
+    <dimen name="top_label_height">80px</dimen>
+    <dimen name="top_label_min_text_size">24px</dimen>
+    <dimen name="top_under_line_height">104px</dimen>
+    <dimen name="top_search">56px</dimen>
+
+    <!--选择标题-->
+    <dimen name="top_bar_title_width">176px</dimen>
+    <dimen name="top_bar_title_height">80px</dimen>
+    <dimen name="top_bar_search_size">56px</dimen>
+
+
+    <!--用户手册-->
+    <!-- 左侧导航栏 -->
+    <dimen name="list_item_height">96px</dimen>
+    <dimen name="list_item_image_size">56px</dimen>
+
+
+    <!--搜索页面-->
+    <dimen name="search_img_back">56px</dimen>
+    <dimen name="search_img_del">56px</dimen>
+    <dimen name="search_history_item_height">68px</dimen>
+    <dimen name="img_no_result_size">380px</dimen>
+    <dimen name="txt_no_result_size">32px</dimen>
+
+
+    <!--语音技巧页面-->
+    <!--背景框-->
+    <dimen name="voice_skill_bg_width">568px</dimen>
+    <dimen name="voice_skill_bg_height">292px</dimen>
+    <dimen name="voice_skill_bg_margin_bottom">40px</dimen>
+    <dimen name="voice_skill_bg_margin_right">44px</dimen>
+    <dimen name="voice_skill_image_size">112px</dimen>
+
+
+
+    <!-- 左侧列表item外框 -->
+    <dimen name="left_category_item_outside_width">266px</dimen>
+    <dimen name="left_category_item_outside_height">80px</dimen>
+    <!-- 左侧列表item 内部 -->
+    <dimen name="left_category_item_width">214px</dimen>
+    <dimen name="left_category_item_height">56px</dimen>
+    <!-- 搜索输入框文本大小 28px -->
+    <dimen name="left_category_search_textsize">22px</dimen>
+    <!-- 搜索icon 28px -->
+    <dimen name="left_category_search_icon">20.83px</dimen>
+
+
+    <!-- 快速上手卡片QuickStart -->
+    <dimen name="quickstart_width">218px</dimen>
+    <dimen name="quickstart_height">248px</dimen>
+    <!-- 快速上手中间图片 -->
+    <dimen name="quickstart_image">120px</dimen>
+
+
+    <!-- 亮点功能HighLights -->
+    <dimen name="hightlight_width">200px</dimen>
+    <dimen name="hightlight_height">200px</dimen>
+    <!-- 快速上手中间图片 -->
+    <dimen name="hightlight_image">64px</dimen>
+
+
+    <!--搜索页面 NewSearchActivity-->
+    <dimen name="search_history_card_w">676px</dimen>
+    <dimen name="search_edittext_card_w">652px</dimen>
+    <dimen name="search_edittext_card_h">72px</dimen>
+    <dimen name="search_img_w">40px</dimen>
+    <dimen name="search_img_h">40px</dimen>
+    <dimen name="search_margin">16px</dimen>
+    <!-- 搜索按钮 -->
+    <dimen name="btn_search_w">124px</dimen>
+    <dimen name="btn_search_h">72px</dimen>
+    <dimen name="btn_search_action_w">160px</dimen>
+    <dimen name="btn_search_action_h">40px</dimen>
+    <dimen name="label_search_history">20px</dimen>
+    <dimen name="search_text_size">22px</dimen>
+    <dimen name="search_result_size">24px</dimen>
+
+    <!-- 弹框尺寸 -->
+    <dimen name="dialog_panel_w">552px</dimen>
+    <dimen name="dialog_panel_h">272px</dimen>
+    <dimen name="dialog_button_w">200px</dimen>
+    <dimen name="dialog_button_h">56px</dimen>
+
+    <!--快速上手网页弹框 相关-->
+    <dimen name="web_group_panel_h">500px</dimen>
+    <dimen name="web_group_panel_w">1010px</dimen>
+    <dimen name="web_group_title_h">88px</dimen>
+    <dimen name="web_group_title_w">1010px</dimen>
+    <dimen name="web_group_content_margin_horizontal">32px</dimen>
+    <dimen name="web_group_close">56px</dimen>
+    <dimen name="web_group_dot_h">62px</dimen>
+    <dimen name="web_group_dot_margin_top">438px</dimen>
+
+    <!--固定数值-->
+    <dimen name="m1">1.0px</dimen>
+    <dimen name="m2">2.0px</dimen>
+    <dimen name="m3">3.0px</dimen>
+    <dimen name="m4">4.0px</dimen>
+    <dimen name="m5">5.0px</dimen>
+    <dimen name="m6">6.0px</dimen>
+    <dimen name="m7">7.0px</dimen>
+    <dimen name="m8">8.0px</dimen>
+    <dimen name="m9">9.0px</dimen>
+    <dimen name="m10">10.0px</dimen>
+    <dimen name="m11">11.0px</dimen>
+    <dimen name="m12">12.0px</dimen>
+    <dimen name="m13">13.0px</dimen>
+    <dimen name="m14">14.0px</dimen>
+    <dimen name="m15">15.0px</dimen>
+    <dimen name="m16">16.0px</dimen>
+    <dimen name="m17">17.0px</dimen>
+    <dimen name="m18">18.0px</dimen>
+    <dimen name="m19">19.0px</dimen>
+    <dimen name="m20">20.0px</dimen>
+    <dimen name="m21">21.0px</dimen>
+    <dimen name="m22">22.0px</dimen>
+    <dimen name="m23">23.0px</dimen>
+    <dimen name="m24">24.0px</dimen>
+    <dimen name="m25">25.0px</dimen>
+    <dimen name="m26">26.0px</dimen>
+    <dimen name="m27">27.0px</dimen>
+    <dimen name="m28">28.0px</dimen>
+    <dimen name="m29">29.0px</dimen>
+    <dimen name="m30">30.0px</dimen>
+    <dimen name="m31">31.0px</dimen>
+    <dimen name="m32">32.0px</dimen>
+    <dimen name="m33">33.0px</dimen>
+    <dimen name="m34">34.0px</dimen>
+    <dimen name="m35">35.0px</dimen>
+    <dimen name="m36">36.0px</dimen>
+    <dimen name="m37">37.0px</dimen>
+    <dimen name="m38">38.0px</dimen>
+    <dimen name="m39">39.0px</dimen>
+    <dimen name="m40">40.0px</dimen>
+    <dimen name="m41">41.0px</dimen>
+    <dimen name="m42">42.0px</dimen>
+    <dimen name="m43">43.0px</dimen>
+    <dimen name="m44">44.0px</dimen>
+    <dimen name="m45">45.0px</dimen>
+    <dimen name="m46">46.0px</dimen>
+    <dimen name="m47">47.0px</dimen>
+    <dimen name="m48">48.0px</dimen>
+    <dimen name="m49">49.0px</dimen>
+    <dimen name="m50">50.0px</dimen>
+    <dimen name="m51">51.0px</dimen>
+    <dimen name="m52">52.0px</dimen>
+    <dimen name="m53">53.0px</dimen>
+    <dimen name="m54">54.0px</dimen>
+    <dimen name="m55">55.0px</dimen>
+    <dimen name="m56">56.0px</dimen>
+    <dimen name="m57">57.0px</dimen>
+    <dimen name="m58">58.0px</dimen>
+    <dimen name="m59">59.0px</dimen>
+    <dimen name="m60">60.0px</dimen>
+    <dimen name="m61">61.0px</dimen>
+    <dimen name="m62">62.0px</dimen>
+    <dimen name="m63">63.0px</dimen>
+    <dimen name="m64">64.0px</dimen>
+    <dimen name="m65">65.0px</dimen>
+    <dimen name="m66">66.0px</dimen>
+    <dimen name="m67">67.0px</dimen>
+    <dimen name="m68">68.0px</dimen>
+    <dimen name="m69">69.0px</dimen>
+    <dimen name="m70">70.0px</dimen>
+    <dimen name="m71">71.0px</dimen>
+    <dimen name="m72">72.0px</dimen>
+    <dimen name="m73">73.0px</dimen>
+    <dimen name="m74">74.0px</dimen>
+    <dimen name="m75">75.0px</dimen>
+    <dimen name="m76">76.0px</dimen>
+    <dimen name="m77">77.0px</dimen>
+    <dimen name="m78">78.0px</dimen>
+    <dimen name="m79">79.0px</dimen>
+    <dimen name="m80">80.0px</dimen>
+    <dimen name="m81">81.0px</dimen>
+    <dimen name="m82">82.0px</dimen>
+    <dimen name="m83">83.0px</dimen>
+    <dimen name="m84">84.0px</dimen>
+    <dimen name="m85">85.0px</dimen>
+    <dimen name="m86">86.0px</dimen>
+    <dimen name="m87">87.0px</dimen>
+    <dimen name="m88">88.0px</dimen>
+    <dimen name="m89">89.0px</dimen>
+    <dimen name="m90">90.0px</dimen>
+    <dimen name="m91">91.0px</dimen>
+    <dimen name="m92">92.0px</dimen>
+    <dimen name="m93">93.0px</dimen>
+    <dimen name="m94">94.0px</dimen>
+    <dimen name="m95">95.0px</dimen>
+    <dimen name="m96">96.0px</dimen>
+    <dimen name="m97">97.0px</dimen>
+    <dimen name="m98">98.0px</dimen>
+    <dimen name="m99">99.0px</dimen>
+    <dimen name="m100">100.0px</dimen>
+
+    <dimen name="m110">110.0px</dimen>
+    <dimen name="m128">128.0px</dimen>
+    <dimen name="m136">136.0px</dimen>
+    <dimen name="m152">152.0px</dimen>
+    <dimen name="m160">160.0px</dimen>
+    <dimen name="m176">176.0px</dimen>
+    <dimen name="m239">239.0px</dimen>
+    <dimen name="m494">494.0px</dimen>
+    <dimen name="m590">590.0px</dimen>
+    <dimen name="m696">696.0px</dimen>
+    <dimen name="m760">760.0px</dimen>
+    <dimen name="m944">944.0px</dimen>
+    <dimen name="m1048">1048.0px</dimen>
+    <dimen name="m1120">1120.0px</dimen>
+    <dimen name="m1234">1234.0px</dimen>
+</resources>

@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Bienvenida",
+    "level": 1,
+    "fileName": "page_0_es.html",
+    "parentName": "root",
+    "weight": 1,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Pantalla",
+    "level": 1,
+    "fileName": "page_1_es.html",
+    "parentName": "root",
+    "weight": 2,
+    "type": "container",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Brillo",
+    "level": 2,
+    "fileName": "page_2_es.html",
+    "parentName": "Pantalla",
+    "weight": 3,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Idioma",
+    "level": 2,
+    "fileName": "page_3_es.html",
+    "parentName": "Pantalla",
+    "weight": 4,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Audio",
+    "level": 1,
+    "fileName": "page_4_es.html",
+    "parentName": "root",
+    "weight": 5,
+    "type": "container",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Volumen",
+    "level": 2,
+    "fileName": "page_5_es.html",
+    "parentName": "Audio",
+    "weight": 6,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  }
+]

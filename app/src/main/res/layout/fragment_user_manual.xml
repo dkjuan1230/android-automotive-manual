@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 左侧导航栏 -->
+    <LinearLayout
+        android:id="@+id/llManualNav"
+        android:layout_width="408px"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/m64"
+        android:background="@drawable/bg_white_radio20"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvManualNav"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/m16"/>
+    </LinearLayout>
+
+    <!-- 右侧内容区（尺寸固定，不受左侧影响） -->
+    <FrameLayout
+        android:id="@+id/webViewContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/m28"
+        android:layout_marginEnd="@dimen/m28"
+        android:background="@android:color/transparent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/llManualNav"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <View
+            android:id="@+id/bg_content"
+            android:layout_width="1356px"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_white_radio20"/>
+
+        <com.autolink.manual.view.NoStateWebView
+            android:id="@+id/webViewManual"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@android:color/transparent"/>
+
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

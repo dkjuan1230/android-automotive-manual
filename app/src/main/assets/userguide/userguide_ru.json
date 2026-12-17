@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Добро пожаловать",
+    "level": 1,
+    "fileName": "page_0_ru.html",
+    "parentName": "root",
+    "weight": 1,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Экран",
+    "level": 1,
+    "fileName": "page_1_ru.html",
+    "parentName": "root",
+    "weight": 2,
+    "type": "container",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Яркость",
+    "level": 2,
+    "fileName": "page_2_ru.html",
+    "parentName": "Экран",
+    "weight": 3,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Язык",
+    "level": 2,
+    "fileName": "page_3_ru.html",
+    "parentName": "Экран",
+    "weight": 4,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Аудио",
+    "level": 1,
+    "fileName": "page_4_ru.html",
+    "parentName": "root",
+    "weight": 5,
+    "type": "container",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  },
+  {
+    "title": "Громкость",
+    "level": 2,
+    "fileName": "page_5_ru.html",
+    "parentName": "Аудио",
+    "weight": 6,
+    "type": "topic",
+    "folderName": "userguide/content/",
+    "searchTitle": 1
+  }
+]

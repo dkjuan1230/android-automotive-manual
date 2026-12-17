@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="CustomTabTextStyle" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:paddingHorizontal">16dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+    <declare-styleable name="TitleButton">
+        <!-- 标题文本 -->
+        <attr name="titleText" format="string" />
+        <!-- 标题颜色 -->
+        <attr name="titleColor" format="color" />
+        <!-- 标题大小 -->
+        <attr name="titleSize" format="dimension" />
+        <!-- 指示器 -->
+        <attr name="showLine" format="boolean" />
+    </declare-styleable>
+</resources>

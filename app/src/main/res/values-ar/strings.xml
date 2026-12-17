@@ -1,0 +1,249 @@
+<resources>
+    <string name="app_name">دليل المالك</string>
+    <string name="tab_recommend">بداية سريعة</string>
+    <string name="tab_highlight">الميزات الرئيسية</string>
+    <string name="tab_voice_skill">مهارات الصوت</string>
+    <string name="tab_user_manual">دليل المستخدم</string>
+    <string name="quick_start_title">بداية سريعة</string>
+    <string name="quick_start_first_title">بداية سهلة</string>
+    <string name="quick_start_first_subtitle">دليل أساسي لمالكي السيارات الجدد</string>
+    <string name="quick_start_first_description">ابدأ بسهولة مع قيادتك الأولى</string>
+    <string name="quick_start_second_title">أساسيات القيادة</string>
+    <string name="quick_start_second_subtitle">دليل تشغيل ميزات القيادة</string>
+    <string name="quick_start_second_description">مساعدة مريحة، بداية سريعة</string>
+    <string name="quick_start_third_title">نظام المعلومات</string>
+    <string name="quick_start_third_subtitle">درس أساسي للتفاعل مع النظام</string>
+    <string name="quick_start_third_description">تشغيل سلس، تجربة ذكية</string>
+    <string name="text_edit_hint">بحث</string>
+    <string name="text_no_search_app">لا توجد تطبيقات ذات صلة</string>
+
+    <!--搜索-->
+    <string name="confirm">تأكيد</string>
+    <string name="search">بحث</string>
+    <string name="done">تم</string>
+    <string name="clear">مسح الكل</string>
+    <string name="cancel">إلغاء</string>
+    <string name="del_all">تأكيد حذف جميع سجلات البحث؟</string>
+    <string name="no_search_history">لا يوجد سجل بحث</string>
+    <string name="no_search_result">لا توجد نتائج بحث</string>
+    <string name="label_search_history">سجل البحث</string>
+
+    <!-- 亮点功能标题 -->
+    <string name="highlight_title">الميزات الرئيسية</string>
+
+    <!-- 其他模块的字符串资源也可以添加 -->
+    <!-- 外观 -->
+    <string name="highlight_appearance_title">المظهر الخارجي</string>
+    <string name="highlight_appearance_subtitle">تصميم مستوحى من الضوء</string>
+    <string name="highlight_appearance_description">تألق طبيعي يأسر قلوب الجميع.</string>
+
+    <!-- 内饰 -->
+    <string name="highlight_interior_title">المقصورة الداخلية</string>
+    <string name="highlight_interior_subtitle">تصميم مقصورة فاخرة بسيطة</string>
+    <string name="highlight_interior_description">راحة نقية تعيد جوهر القيادة.</string>
+
+    <!-- 健康 -->
+    <string name="highlight_health_title">الصحة</string>
+    <string name="highlight_health_subtitle">مقصورة نقية خالية من الفورمالديهايد والبنزين</string>
+    <string name="highlight_health_description">حماية متعددة الأبعاد لمساحة نقية. صحة العائلة أولاً.</string>
+
+    <!-- 空间 -->
+    <string name="highlight_space_title">المساحة</string>
+    <string name="highlight_space_subtitle">المساحة الثالثة الفاخرة للعائلة</string>
+    <string name="highlight_space_description">أبعاد مساحة تتجاوز الحجم، تمنحك منزلاً متنقلاً.</string>
+
+    <!-- 安全 -->
+    <string name="highlight_safety_title">السلامة</string>
+    <string name="highlight_safety_subtitle">نظام حماية السلامة الدرع الأقصى</string>
+    <string name="highlight_safety_description">سلامة هيكل بمستوى درع، لأمان مثالي على الطريق.</string>
+
+    <!-- 续航 -->
+    <string name="highlight_endurance_title">المدى</string>
+    <string name="highlight_endurance_subtitle">مدى حقيقي شامل ومتفوق</string>
+    <string name="highlight_endurance_description">انعدام القلق هو الحد الأدنى. استهلاك منخفض وكفاءة عالية للذهاب أبعد.</string>
+
+    <!-- 保障 -->
+    <string name="highlight_guarantee_title">الجودة</string>
+    <string name="highlight_guarantee_subtitle">ضمان جودة التصنيع الذكي العالي</string>
+    <string name="highlight_guarantee_description">نظام تصنيع بلو فالي ماجنا الذكي العالي، ضمان جودة شامل.</string>
+
+    <!-- 智驾 -->
+    <string name="highlight_intelligent_driving_title">القيادة الذكية</string>
+    <string name="highlight_intelligent_driving_subtitle">قيادة ذكية بإدراك كامل</string>
+    <string name="highlight_intelligent_driving_description">إدراك فعال، حماية مضاعفة.</string>
+
+    <!-- 交互 -->
+    <string name="highlight_interaction_title">التفاعل</string>
+    <string name="highlight_interaction_subtitle">تفاعل نظام بيئي متطور ذاتياً</string>
+    <string name="highlight_interaction_description">آلاف الكلمات، نقرة واحدة للتعامل.</string>
+
+    <string name="voice_skill_title">مهارات الصوت</string>
+
+    <!-- 语音技巧模块的字符串资源 -->
+    <string name="voice_skill_car_title">بدون تنبيه</string>
+    <string name="voice_skill_car_hint"></string>
+    <string name="voice_skill_car_destination">أوامر بدون إيقاظ</string>
+    <string name="voice_skill_car_destination_tip0">أوامر بدون إيقاظ</string>
+    <string name="voice_skill_car_destination_tip1">العودة إلى الصفحة الرئيسية</string>
+    <string name="voice_skill_car_destination_tip2">زيادة الصوت</string>
+    <string name="voice_skill_car_destination_tip3">خفض الصوت</string>
+    <string name="voice_skill_car_destination_tip4">فتح الصوت</string>
+    <string name="voice_skill_car_destination_tip5">كتم الصوت</string>
+    <string name="voice_skill_car_destination_tip6">تفتيح الشاشة</string>
+    <string name="voice_skill_car_destination_tip7">تعتيم الشاشة</string>
+    <string name="voice_skill_car_destination_tip8">إيقاف تشغيل الشاشة (باستثناء لوحة العدادات على الشاشة المركزية)</string>
+
+    <!-- 语音技巧模块的字符串资源 -->
+    <string name="voice_skill_navigation_title">الملاحة</string>
+    <string name="voice_skill_navigation_hint">قل "جيهو جيهو" أو اضغط زر الصوت على يمين عجلة القيادة، ثم قل</string>
+    <string name="voice_skill_navigation_destination">الوجهة</string>
+    <!--    <string name="voice_skill_navigation_destination_home">导航回家</string>-->
+    <!--    <string name="voice_skill_navigation_destination_company">导航去公司</string>-->
+    <string name="voice_skill_navigation_destination_tiananmen">أريد الذهاب إلى تيانانمن</string>
+    <string name="voice_skill_navigation_destination_tiananmen1">الملاحة إلى محطة الوقود</string>
+    <!--    <string name="voice_skill_navigation_destination_tiananmen2">查询当前位置</string>-->
+    <string name="voice_skill_navigation_surrounding_search">البحث القريب</string>
+    <string name="voice_skill_navigation_surrounding_charging_station">ابحث عن محطات الشحن القريبة</string>
+    <string name="voice_skill_navigation_surrounding_parking_lot">ابحث عن أقرب موقف سيارات</string>
+    <string name="voice_skill_navigation_surrounding_supermarket">ابحث عن المتاجر القريبة</string>
+    <string name="voice_skill_navigation_surrounding_car_wash">أريد غسل سيارتي</string>
+    <string name="voice_skill_navigation_surrounding_charging">أريد الشحن</string>
+    <string name="voice_skill_navigation_map_operation">تشغيل الخريطة</string>
+    <string name="voice_skill_navigation_map_open_traffic">إظهار حركة المرور</string>
+    <string name="voice_skill_navigation_map_close_traffic">إخفاء حركة المرور</string>
+    <string name="voice_skill_navigation_map_switch_2d">تبديل الخريطة إلى وضع ثنائي الأبعاد</string>
+    <string name="voice_skill_navigation_map_switch_3d">تبديل الخريطة إلى وضع ثلاثي الأبعاد</string>
+    <string name="voice_skill_navigation_map_switch_howlong">كم من الوقت حتى الوصول</string>
+
+    <string name="voice_skill_multimedia_title">الوسائط</string>
+    <string name="voice_skill_multimedia_hint"></string>
+    <string name="voice_skill_multimedia_play_music">الموسيقى</string>
+    <string name="voice_skill_multimedia_play_music_general">تشغيل الموسيقى</string>
+    <string name="voice_skill_multimedia_play_music_desire">أريد الاستماع إلى الموسيقى</string>
+    <string name="voice_skill_multimedia_play_music_specific">تشغيل تشيليشيانغ</string>
+    <string name="voice_skill_multimedia_play_music_artist">تشغيل أغاني آندي لاو</string>
+    <string name="voice_skill_multimedia_play_video">الفيديو</string>
+    <string name="voice_skill_multimedia_play_video_general">تشغيل الفيديو</string>
+    <string name="voice_skill_multimedia_play_video_specific">أريد مشاهدة فيلم</string>
+    <string name="voice_skill_multimedia_play_video_specific1">أريد مشاهدة عملية البحر الأحمر</string>
+    <string name="voice_skill_multimedia_listen_radio">الراديو</string>
+    <string name="voice_skill_multimedia_listen_radio_general">أريد الاستماع إلى الراديو</string>
+    <string name="voice_skill_multimedia_listen_radio_specific">تشغيل الراديو</string>
+    <string name="voice_skill_multimedia_listen_radio_specific1">الاستماع إلى FM</string>
+    <string name="voice_skill_multimedia_listen_audio">الصوتيات</string>
+    <string name="voice_skill_multimedia_listen_audio_cross_talk">أريد الاستماع إلى حوار كوميدي</string>
+    <string name="voice_skill_multimedia_listen_audio_news">تشغيل أخبار الترفيه</string>
+    <string name="voice_skill_multimedia_listen_audio_news1">أريد الاستماع إلى الكتب الصوتية</string>
+    <string name="voice_skill_multimedia_control_play">التحكم في التشغيل</string>
+    <string name="voice_skill_multimedia_control_play_previous">السابق/التالي</string>
+    <string name="voice_skill_multimedia_control_play_next">إيقاف/تشغيل</string>
+    <string name="voice_skill_multimedia_control_play_pause">تشغيل عشوائي</string>
+
+    <string name="voice_skill_phone_title">الهاتف</string>
+    <string name="voice_skill_phone_hint"></string>
+    <string name="voice_skill_phone_call">إجراء مكالمة</string>
+    <string name="voice_skill_phone_call_general">أريد إجراء مكالمة</string>
+    <string name="voice_skill_phone_call_specific">اتصل بـ #جهة_الاتصال#</string>
+    <string name="voice_skill_phone_call_history">اتصل بـ #رقم_الهاتف#</string>
+    <string name="voice_skill_phone_call_answer">اتصل بخدمة العملاء</string>
+    <string name="voice_skill_phone_call_callback">إعادة الاتصال</string>
+    <string name="voice_skill_phone_redial_callback">معاودة الاتصال</string>
+    <string name="voice_skill_phone_customer_service">عرض الهاتف</string>
+    <string name="voice_skill_phone_customer_service_call">عرض سجل المكالمات</string>
+    <string name="voice_skill_phone_customer_service_desire">فتح جهات الاتصال</string>
+
+    <string name="voice_skill_air_conditioner_title">مكيف الهواء</string>
+    <string name="voice_skill_air_conditioner_hint">قل "جيهو جيهو" أو اضغط زر الصوت على يمين عجلة القيادة، ثم قل</string>
+    <string name="voice_skill_air_conditioner_switch">تشغيل/إيقاف التكييف</string>
+    <string name="voice_skill_air_conditioner_switch_on">تشغيل التكييف</string>
+    <string name="voice_skill_air_conditioner_switch_off">إيقاف التكييف</string>
+    <string name="voice_skill_air_conditioner_temperature">ضبط درجة الحرارة</string>
+    <string name="voice_skill_air_conditioner_temperature_set">ضبط حرارة التكييف إلى ٢٦ درجة</string>
+    <string name="voice_skill_air_conditioner_temperature_decrease">خفض حرارة التكييف</string>
+    <string name="voice_skill_air_conditioner_temperature_passenger_max">ضبط حرارة التكييف إلى الحد الأقصى</string>
+    <string name="voice_skill_air_conditioner_fan_speed">سرعة المروحة</string>
+    <string name="voice_skill_air_conditioner_fan_speed_set">ضبط سرعة مروحة التكييف إلى المستوى ٢</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease">خفض سرعة مروحة التكييف</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease1">ضبط سرعة مروحة التكييف إلى الحد الأقصى</string>
+    <string name="voice_skill_air_conditioner_direction">اتجاه الهواء</string>
+    <string name="voice_skill_air_conditioner_direction_face">تشغيل فتحة الوجه</string>
+    <string name="voice_skill_air_conditioner_direction_window">تشغيل مزيل ضباب النافذة</string>
+    <string name="voice_skill_air_conditioner_direction_feet">تشغيل فتحة القدم</string>
+    <string name="voice_skill_air_conditioner_cycle_defrost">ضبط الوضع</string>
+    <string name="voice_skill_air_conditioner_cycle_external">تشغيل التدوير الخارجي</string>
+    <string name="voice_skill_air_conditioner_cycle_internal_off">تشغيل التكييف</string>
+    <string name="voice_skill_air_conditioner_defrost_front">تشغيل مزيل الصقيع الأمامي</string>
+
+
+    <string name="voice_skill_vehicle_settings_title">التحكم بالمركبة</string>
+    <string name="voice_skill_vehicle_settings_hint"></string>
+    <string name="voice_skill_vehicle_settings_window">التحكم بالنوافذ</string>
+    <string name="voice_skill_vehicle_settings_window_front_open">فتح النوافذ</string>
+    <string name="voice_skill_vehicle_settings_window_driver_half">إغلاق النوافذ</string>
+    <string name="voice_skill_vehicle_settings_mirror">مفتاح المرآة</string>
+    <string name="voice_skill_vehicle_settings_mirror_close">إيقاف تشغيل المرآة</string>
+    <string name="voice_skill_vehicle_settings_mirror_open">تشغيل المرآة</string>
+    <string name="voice_skill_vehicle_settings_volume">ضبط الصوت</string>
+    <string name="voice_skill_vehicle_settings_volume_increase">رفع الصوت</string>
+    <string name="voice_skill_vehicle_settings_volume_navigation_decrease">خفض صوت الملاحة</string>
+    <string name="voice_skill_vehicle_settings_volume_music_increase">رفع صوت الموسيقى</string>
+    <string name="voice_skill_vehicle_settings_brightness">ضبط السطوع</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_bright">تعتيم الشاشة</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_dark">تفتيح الشاشة</string>
+    <string name="voice_skill_vehicle_settings_mode_switch">الوضع الداكن/الفاتح</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example">التبديل إلى الوضع الفاتح</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example1">التبديل إلى الوضع الداكن</string>
+
+    <!-- 续航查询 -->
+    <string name="voice_skill_info_range_title">البحث</string>
+    <string name="voice_skill_info_query">استعلام المدى (كهربائي)</string>
+    <string name="voice_skill_info_query1">تحقق من المدى المتبقي</string>
+    <string name="voice_skill_info_query2">تحقق من البطارية المتبقية</string>
+    <!--    <string name="voice_skill_info_query_range">能耗查询（新能源）</string>-->
+    <!--    <string name="voice_skill_info_query_range1">查询小计能耗</string>-->
+    <!--    <string name="voice_skill_info_query_range2">查询累计能耗</string>-->
+    <string name="voice_skill_info_query_battery">استعلام الطقس</string>
+    <string name="voice_skill_info_query_battery1">أخبرني عن طقس اليوم</string>
+    <string name="voice_skill_info_query_battery2">مؤشر غسيل السيارات في بكين</string>
+
+    <!-- 能耗查询 -->
+    <string name="voice_skill_info_query_energy">استهلاك الطاقة</string>
+    <string name="voice_skill_info_query_energy_trip">تحقق من استهلاك طاقة الرحلة</string>
+    <string name="voice_skill_info_query_energy_total">تحقق من إجمالي استهلاك الطاقة</string>
+
+    <!-- 天气查询 -->
+    <string name="voice_skill_weather_query">استعلام الطقس</string>
+    <string name="voice_skill_weather_query_today">أخبرني عن طقس اليوم</string>
+    <string name="voice_skill_weather_query_rain">هل ستمطر اليوم؟</string>
+    <string name="voice_skill_weather_query_general">كيف الجو اليوم؟</string>
+    <string name="voice_skill_weather_query_car_wash">مؤشر غسيل السيارات اليوم</string>
+    <string name="voice_skill_weather_query_dress_code">دليل الملابس لشانغهاي</string>
+
+    <string name="user_manual_title">دليل المستخدم</string>
+    <!-- 用户手册模块的字符串资源 -->
+    <string name="user_manual_section_one_title">مرحباً</string>
+    <string name="user_manual_section_one_path">N50AS/content/n50ai_om_00.html</string>
+    <string name="user_manual_section_two_title">تشغيل المركبة الأساسي</string>
+    <string name="user_manual_section_two_path">N50AS/content/n50ai_om_0201.html</string>
+    <string name="user_manual_section_three_title">ميزات القيادة الذكية</string>
+    <string name="user_manual_section_three_path">N50AS/content/n50ai_om_040201.html</string>
+    <string name="search_clear">مسح</string>
+
+    <!-- 亮点功能 - 分区标题 -->
+    <string name="owner_must_see">يجب مشاهدته</string>
+    <string name="highlight_tips">نصائح مميزة</string>
+
+    <!-- 亮点功能 - 顶部Banner卡片 -->
+    <string name="highlight_top_cross_screen">اتصال عبر الشاشات</string>
+    <string name="highlight_top_super_chip">شريحة فائقة</string>
+    <string name="highlight_top_overhead_screen">شاشة علوية</string>
+    <string name="highlight_top_smart_assistant">مساعد ذكي</string>
+
+    <!-- 亮点功能 - 车主必看卡片 -->
+    <string name="highlight_must_see_welcome">مرحباً</string>
+    <string name="highlight_must_see_exterior">الجزء الخارجي للمركبة</string>
+    <string name="highlight_must_see_notice">إشعار المستخدم</string>
+    <string name="highlight_must_see_tips">نصائح</string>
+    <string name="highlight_must_see_icons">دليل الرموز</string>
+    <string name="highlight_must_see_recycling">إعادة التدوير والبيئة</string>
+</resources>

@@ -1,0 +1,249 @@
+<resources>
+    <string name="app_name">Guía del propietario</string>
+    <string name="tab_recommend">Inicio Rápido</string>
+    <string name="tab_highlight">Características clave</string>
+    <string name="tab_voice_skill">Habilidades de voz</string>
+    <string name="tab_user_manual">Manual del usuario</string>
+    <string name="quick_start_title">Inicio Rápido</string>
+    <string name="quick_start_first_title">Inicio Fácil</string>
+    <string name="quick_start_first_subtitle">Guía Esencial para Nuevos Propietarios</string>
+    <string name="quick_start_first_description">Comience fácilmente con su primer viaje</string>
+    <string name="quick_start_second_title">Conceptos Básicos de Conducción</string>
+    <string name="quick_start_second_subtitle">Guía de Funcionamiento de Conducción</string>
+    <string name="quick_start_second_description">Asistencia cómoda, inicio rápido</string>
+    <string name="quick_start_third_title">Sistema de Infoentretenimiento</string>
+    <string name="quick_start_third_subtitle">Tutorial Básico del Sistema</string>
+    <string name="quick_start_third_description">Operación fluida, experiencia inteligente</string>
+    <string name="text_edit_hint">  Buscar</string>
+    <string name="text_no_search_app">Sin aplicaciones relacionadas</string>
+
+    <!--搜索-->
+    <string name="confirm">Confirmar</string>
+    <string name="search">Buscar</string>
+    <string name="done">Listo</string>
+    <string name="clear">Borrar todo</string>
+    <string name="cancel">Cancelar</string>
+    <string name="del_all">¿Confirmar eliminar todo el historial de búsqueda?</string>
+    <string name="no_search_history">Sin historial de búsqueda</string>
+    <string name="no_search_result">Sin resultados de búsqueda</string>
+    <string name="label_search_history">Historial de búsqueda</string>
+
+    <!-- 亮点功能标题 -->
+    <string name="highlight_title">Características clave</string>
+
+    <!-- 其他模块的字符串资源也可以添加 -->
+    <!-- 外观 -->
+    <string name="highlight_appearance_title">Exterior</string>
+    <string name="highlight_appearance_subtitle">Diseño Inspirado en la Luz</string>
+    <string name="highlight_appearance_description">Brillo natural que cautiva a todos.</string>
+
+    <!-- 内饰 -->
+    <string name="highlight_interior_title">Interior</string>
+    <string name="highlight_interior_subtitle">Diseño de Cabina de Lujo Minimalista</string>
+    <string name="highlight_interior_description">Confort puro que restaura la esencia de la conducción.</string>
+
+    <!-- 健康 -->
+    <string name="highlight_health_title">Salud</string>
+    <string name="highlight_health_subtitle">Cabina Pura Cero Formaldehído, Cero Benceno</string>
+    <string name="highlight_health_description">Protección multidimensional para un espacio puro. La salud familiar es primero.</string>
+
+    <!-- 空间 -->
+    <string name="highlight_space_title">Espacio</string>
+    <string name="highlight_space_subtitle">Tercer Espacio Familiar de Lujo</string>
+    <string name="highlight_space_description">Dimensiones de espacio más allá del tamaño, un hogar móvil para usted.</string>
+
+    <!-- 安全 -->
+    <string name="highlight_safety_title">Seguridad</string>
+    <string name="highlight_safety_subtitle">Sistema de Protección de Seguridad Escudo Supremo</string>
+    <string name="highlight_safety_description">Seguridad de carrocería grado blindaje para una perfecta tranquilidad en la carretera.</string>
+
+    <!-- 续航 -->
+    <string name="highlight_endurance_title">Autonomía</string>
+    <string name="highlight_endurance_subtitle">Autonomía Real Superior en Todo Terreno</string>
+    <string name="highlight_endurance_description">Cero ansiedad es solo la base. Bajo consumo, alta eficiencia para ir más lejos.</string>
+
+    <!-- 保障 -->
+    <string name="highlight_guarantee_title">Calidad</string>
+    <string name="highlight_guarantee_subtitle">Garantía de Calidad de Fabricación Inteligente de Alta Gama</string>
+    <string name="highlight_guarantee_description">Sistema de fabricación inteligente Blue Valley Magna de alta gama, garantía de calidad total.</string>
+
+    <!-- 智驾 -->
+    <string name="highlight_intelligent_driving_title">Conducción Inteligente</string>
+    <string name="highlight_intelligent_driving_subtitle">Conducción Inteligente de Percepción Total</string>
+    <string name="highlight_intelligent_driving_description">Percepción eficiente, protección duplicada.</string>
+
+    <!-- 交互 -->
+    <string name="highlight_interaction_title">Interacción</string>
+    <string name="highlight_interaction_subtitle">Interacción de Ecosistema Autoevolutivo</string>
+    <string name="highlight_interaction_description">Miles de palabras, un toque para resolver.</string>
+
+    <string name="voice_skill_title">Habilidades de voz</string>
+
+    <!-- 语音技巧模块的字符串资源 -->
+    <string name="voice_skill_car_title">Sin Activación</string>
+    <string name="voice_skill_car_hint"></string>
+    <string name="voice_skill_car_destination">Comandos Sin Activación</string>
+    <string name="voice_skill_car_destination_tip0">Comandos Sin Activación</string>
+    <string name="voice_skill_car_destination_tip1">Volver a la página de inicio</string>
+    <string name="voice_skill_car_destination_tip2">Subir Volumen</string>
+    <string name="voice_skill_car_destination_tip3">Bajar Volumen</string>
+    <string name="voice_skill_car_destination_tip4">Activar Sonido</string>
+    <string name="voice_skill_car_destination_tip5">Silenciar</string>
+    <string name="voice_skill_car_destination_tip6">Aumentar Brillo</string>
+    <string name="voice_skill_car_destination_tip7">Reducir Brillo</string>
+    <string name="voice_skill_car_destination_tip8">Apagar pantalla (excepto el panel de instrumentos en la pantalla central)</string>
+
+    <!-- 语音技巧模块的字符串资源 -->
+    <string name="voice_skill_navigation_title">Navegación</string>
+    <string name="voice_skill_navigation_hint">Diga "Jihu Jihu" o presione el botón de voz a la derecha del volante, luego diga</string>
+    <string name="voice_skill_navigation_destination">Destino</string>
+    <!--    <string name="voice_skill_navigation_destination_home">导航回家</string>-->
+    <!--    <string name="voice_skill_navigation_destination_company">导航去公司</string>-->
+    <string name="voice_skill_navigation_destination_tiananmen">Quiero ir a Tiananmen</string>
+    <string name="voice_skill_navigation_destination_tiananmen1">Navegar a la gasolinera</string>
+    <!--    <string name="voice_skill_navigation_destination_tiananmen2">查询当前位置</string>-->
+    <string name="voice_skill_navigation_surrounding_search">Búsqueda Cercana</string>
+    <string name="voice_skill_navigation_surrounding_charging_station">Buscar estaciones de carga cercanas</string>
+    <string name="voice_skill_navigation_surrounding_parking_lot">Buscar estacionamiento más cercano</string>
+    <string name="voice_skill_navigation_surrounding_supermarket">Buscar supermercados cercanos</string>
+    <string name="voice_skill_navigation_surrounding_car_wash">Quiero lavar mi auto</string>
+    <string name="voice_skill_navigation_surrounding_charging">Quiero cargar</string>
+    <string name="voice_skill_navigation_map_operation">Operación del Mapa</string>
+    <string name="voice_skill_navigation_map_open_traffic">Mostrar tráfico</string>
+    <string name="voice_skill_navigation_map_close_traffic">Ocultar tráfico</string>
+    <string name="voice_skill_navigation_map_switch_2d">Cambiar mapa a modo 2D</string>
+    <string name="voice_skill_navigation_map_switch_3d">Cambiar mapa a modo 3D</string>
+    <string name="voice_skill_navigation_map_switch_howlong">Cuánto falta para llegar</string>
+
+    <string name="voice_skill_multimedia_title">Multimedia</string>
+    <string name="voice_skill_multimedia_hint"></string>
+    <string name="voice_skill_multimedia_play_music">Música</string>
+    <string name="voice_skill_multimedia_play_music_general">Reproducir música</string>
+    <string name="voice_skill_multimedia_play_music_desire">Quiero escuchar música</string>
+    <string name="voice_skill_multimedia_play_music_specific">Reproducir Qilixiang</string>
+    <string name="voice_skill_multimedia_play_music_artist">Reproducir canciones de Andy Lau</string>
+    <string name="voice_skill_multimedia_play_video">Video</string>
+    <string name="voice_skill_multimedia_play_video_general">Reproducir video</string>
+    <string name="voice_skill_multimedia_play_video_specific">Quiero ver una película</string>
+    <string name="voice_skill_multimedia_play_video_specific1">Quiero ver Operación Mar Rojo</string>
+    <string name="voice_skill_multimedia_listen_radio">Radio</string>
+    <string name="voice_skill_multimedia_listen_radio_general">Quiero escuchar la radio</string>
+    <string name="voice_skill_multimedia_listen_radio_specific">Encender radio</string>
+    <string name="voice_skill_multimedia_listen_radio_specific1">Escuchar FM</string>
+    <string name="voice_skill_multimedia_listen_audio">Audio</string>
+    <string name="voice_skill_multimedia_listen_audio_cross_talk">Quiero escuchar comedia</string>
+    <string name="voice_skill_multimedia_listen_audio_news">Reproducir noticias de entretenimiento</string>
+    <string name="voice_skill_multimedia_listen_audio_news1">Quiero escuchar audiolibros</string>
+    <string name="voice_skill_multimedia_control_play">Control de Reproducción</string>
+    <string name="voice_skill_multimedia_control_play_previous">Anterior/Siguiente</string>
+    <string name="voice_skill_multimedia_control_play_next">Pausa/Reproducir</string>
+    <string name="voice_skill_multimedia_control_play_pause">Aleatorio</string>
+
+    <string name="voice_skill_phone_title">Teléfono</string>
+    <string name="voice_skill_phone_hint"></string>
+    <string name="voice_skill_phone_call">Hacer Llamada</string>
+    <string name="voice_skill_phone_call_general">Quiero hacer una llamada</string>
+    <string name="voice_skill_phone_call_specific">Llamar a #contacto#</string>
+    <string name="voice_skill_phone_call_history">Llamar al #número#</string>
+    <string name="voice_skill_phone_call_answer">Llamar a servicio al cliente</string>
+    <string name="voice_skill_phone_call_callback">Remarcar</string>
+    <string name="voice_skill_phone_redial_callback">Devolver llamada</string>
+    <string name="voice_skill_phone_customer_service">Ver Teléfono</string>
+    <string name="voice_skill_phone_customer_service_call">Ver Historial de Llamadas</string>
+    <string name="voice_skill_phone_customer_service_desire">Abrir Contactos</string>
+
+    <string name="voice_skill_air_conditioner_title">Aire Acondicionado</string>
+    <string name="voice_skill_air_conditioner_hint">Diga "Jihu Jihu" o presione el botón de voz a la derecha del volante, luego diga</string>
+    <string name="voice_skill_air_conditioner_switch">Encendido/Apagado A/C</string>
+    <string name="voice_skill_air_conditioner_switch_on">Encender A/C</string>
+    <string name="voice_skill_air_conditioner_switch_off">Apagar A/C</string>
+    <string name="voice_skill_air_conditioner_temperature">Ajuste de Temperatura</string>
+    <string name="voice_skill_air_conditioner_temperature_set">Ajustar temperatura a 26°C</string>
+    <string name="voice_skill_air_conditioner_temperature_decrease">Bajar temperatura</string>
+    <string name="voice_skill_air_conditioner_temperature_passenger_max">Ajustar temperatura al máximo</string>
+    <string name="voice_skill_air_conditioner_fan_speed">Velocidad del Ventilador</string>
+    <string name="voice_skill_air_conditioner_fan_speed_set">Ajustar ventilador a nivel 2</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease">Reducir velocidad del ventilador</string>
+    <string name="voice_skill_air_conditioner_fan_speed_decrease1">Ajustar ventilador al máximo</string>
+    <string name="voice_skill_air_conditioner_direction">Dirección del Aire</string>
+    <string name="voice_skill_air_conditioner_direction_face">Activar ventilación frontal</string>
+    <string name="voice_skill_air_conditioner_direction_window">Activar desempañador</string>
+    <string name="voice_skill_air_conditioner_direction_feet">Activar ventilación de pies</string>
+    <string name="voice_skill_air_conditioner_cycle_defrost">Ajuste de Modo</string>
+    <string name="voice_skill_air_conditioner_cycle_external">Activar circulación externa</string>
+    <string name="voice_skill_air_conditioner_cycle_internal_off">Activar A/C</string>
+    <string name="voice_skill_air_conditioner_defrost_front">Activar desempañador delantero</string>
+
+
+    <string name="voice_skill_vehicle_settings_title">Control del Vehículo</string>
+    <string name="voice_skill_vehicle_settings_hint"></string>
+    <string name="voice_skill_vehicle_settings_window">Control de Ventanas</string>
+    <string name="voice_skill_vehicle_settings_window_front_open">Abrir ventanas</string>
+    <string name="voice_skill_vehicle_settings_window_driver_half">Cerrar ventanas</string>
+    <string name="voice_skill_vehicle_settings_mirror">Interruptor de espejos</string>
+    <string name="voice_skill_vehicle_settings_mirror_close">Apagar espejos</string>
+    <string name="voice_skill_vehicle_settings_mirror_open">Encender espejos</string>
+    <string name="voice_skill_vehicle_settings_volume">Ajuste de Volumen</string>
+    <string name="voice_skill_vehicle_settings_volume_increase">Subir volumen</string>
+    <string name="voice_skill_vehicle_settings_volume_navigation_decrease">Bajar volumen de navegación</string>
+    <string name="voice_skill_vehicle_settings_volume_music_increase">Subir volumen de música</string>
+    <string name="voice_skill_vehicle_settings_brightness">Ajuste de Brillo</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_bright">Reducir brillo</string>
+    <string name="voice_skill_vehicle_settings_brightness_too_dark">Aumentar brillo</string>
+    <string name="voice_skill_vehicle_settings_mode_switch">Modo Oscuro/Claro</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example">Cambiar a modo claro</string>
+    <string name="voice_skill_vehicle_settings_mode_switch_example1">Cambiar a modo oscuro</string>
+
+    <!-- 续航查询 -->
+    <string name="voice_skill_info_range_title">Búsqueda</string>
+    <string name="voice_skill_info_query">Consulta de Autonomía (EV)</string>
+    <string name="voice_skill_info_query1">Verificar autonomía restante</string>
+    <string name="voice_skill_info_query2">Verificar batería restante</string>
+    <!--    <string name="voice_skill_info_query_range">能耗查询（新能源）</string>-->
+    <!--    <string name="voice_skill_info_query_range1">查询小计能耗</string>-->
+    <!--    <string name="voice_skill_info_query_range2">查询累计能耗</string>-->
+    <string name="voice_skill_info_query_battery">Consulta del Clima</string>
+    <string name="voice_skill_info_query_battery1">Dime el clima de hoy</string>
+    <string name="voice_skill_info_query_battery2">Índice de lavado de autos en Pekín</string>
+
+    <!-- 能耗查询 -->
+    <string name="voice_skill_info_query_energy">Consumo de Energía</string>
+    <string name="voice_skill_info_query_energy_trip">Verificar consumo del viaje</string>
+    <string name="voice_skill_info_query_energy_total">Verificar consumo total</string>
+
+    <!-- 天气查询 -->
+    <string name="voice_skill_weather_query">Consulta del Clima</string>
+    <string name="voice_skill_weather_query_today">Dime el clima de hoy</string>
+    <string name="voice_skill_weather_query_rain">¿Lloverá hoy?</string>
+    <string name="voice_skill_weather_query_general">¿Cómo está hoy?</string>
+    <string name="voice_skill_weather_query_car_wash">Índice de lavado de autos hoy</string>
+    <string name="voice_skill_weather_query_dress_code">Guía de vestimenta para Shanghái</string>
+
+    <string name="user_manual_title">Manual del usuario</string>
+    <!-- 用户手册模块的字符串资源 -->
+    <string name="user_manual_section_one_title">Bienvenido</string>
+    <string name="user_manual_section_one_path">N50AS/content/n50ai_om_00.html</string>
+    <string name="user_manual_section_two_title">Operación Básica del Vehículo</string>
+    <string name="user_manual_section_two_path">N50AS/content/n50ai_om_0201.html</string>
+    <string name="user_manual_section_three_title">Funciones de Conducción Inteligente</string>
+    <string name="user_manual_section_three_path">N50AS/content/n50ai_om_040201.html</string>
+    <string name="search_clear">Limpiar</string>
+
+    <!-- 亮点功能 - 分区标题 -->
+    <string name="owner_must_see">Imprescindible</string>
+    <string name="highlight_tips">Consejos Destacados</string>
+
+    <!-- 亮点功能 - 顶部Banner卡片 -->
+    <string name="highlight_top_cross_screen">Conexión entre Pantallas</string>
+    <string name="highlight_top_super_chip">Super Chip</string>
+    <string name="highlight_top_overhead_screen">Pantalla Superior</string>
+    <string name="highlight_top_smart_assistant">Asistente Inteligente</string>
+
+    <!-- 亮点功能 - 车主必看卡片 -->
+    <string name="highlight_must_see_welcome">Bienvenido</string>
+    <string name="highlight_must_see_exterior">Exterior del Vehículo</string>
+    <string name="highlight_must_see_notice">Aviso al Usuario</string>
+    <string name="highlight_must_see_tips">Consejos</string>
+    <string name="highlight_must_see_icons">Guía de Iconos</string>
+    <string name="highlight_must_see_recycling">Reciclaje y Medio Ambiente</string>
+</resources>
