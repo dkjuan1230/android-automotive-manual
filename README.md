@@ -1,10 +1,10 @@
 # In-vehicle Android manual
 
-[中文说明 · 多语言车载电子手册](#中文说明)
+[English](#english) · [日本語](#日本語) · [中文说明 · 多语言车载电子手册](#中文说明)
+
+## English
 
 Java and Kotlin vehicle manual with hierarchical navigation, multilingual offline content, search, WebView and media playback.
-
-車載向けの多言語電子マニュアルです。検索結果から該当ページを開き、目次の選択状態と WebView の表示を合わせる処理を実装しています。
 
 <img src="docs/screens/home.png" width="85%" alt="In-vehicle guide with voice command categories">
 
@@ -31,10 +31,6 @@ flowchart TD
 
 [SearchActivity](app/src/main/java/com/autolink/multilanguage/SearchActivity.java) returns a title and an optional HTML path. [MainActivity](app/src/main/java/com/autolink/multilanguage/MainActivity.java) switches to the manual tab. It prefers the path when present, which helps distinguish pages with matching titles. [UserManualFragment](app/src/main/java/com/autolink/manual/fragment/UserManualFragment.java) handles selection and page loading.
 
-### 実装の見どころ
-
-同じ見出しが複数の章にある場合、タイトルだけでは目的のページを区別できません。検索結果に HTML のパスが含まれていれば、そのパスを優先します。パスがない場合はタイトルで検索します。公開版では、車両専用の環境がなくてもサンプルの目次と検索処理を確認できます。
-
 ## Build
 
 Open the repository root in Android Studio with JDK 17 and Android SDK 36. The minimum device version is Android 10 (API 29). Use `./gradlew :app:assembleDebug` on macOS/Linux or `.\gradlew.bat :app:assembleDebug` on Windows. The wrapper uses Gradle 8.11.1. The first build requires internet access for dependencies.
@@ -46,6 +42,22 @@ Read [the app entry points](app/src/main/java/com/autolink/multilanguage), [manu
 ## Public build
 
 The application source and XML layouts are included. Product manuals, artwork, fonts and videos are replaced with synthetic pages, vector placeholders, system fonts and short generated clips. Some product-specific deep links may have no sample target. The default build uses portable property readers. The original vehicle-specific Java readers are in [src/vendor](app/src/vendor). To compile them, provide a compatible authorized app/libs/framework.jar and use -PvehicleSdk. OEM integrations require a compatible system image. Private Maven credentials, production endpoints and signing keys are excluded.
+
+---
+
+## 日本語
+
+車載向けの多言語電子マニュアルです。検索結果から該当ページを開き、目次の選択状態と WebView の表示を合わせる処理を実装しています。
+
+### 実装の見どころ
+
+同じ見出しが複数の章にある場合、タイトルだけでは目的のページを区別できません。検索結果に HTML のパスが含まれていれば、そのパスを優先します。パスがない場合はタイトルで検索します。公開版では、車両専用の環境がなくてもサンプルの目次と検索処理を確認できます。
+
+### 動作確認
+
+英語に切り替えて `Brightness` を検索し、結果を開いて目次の選択位置と本文を照合します。[サンプル](app/src/main/assets/userguide)は中国語、英語、アラビア語、スペイン語、ロシア語に対応しています。
+
+JDK 17、Android SDK 36、Android 10 以上の端末を使用します。Windows では `.\gradlew.bat :app:assembleDebug` でビルドできます。公開版の画像や動画は差し替え済みです。車両固有の機能には専用の環境が必要です。
 
 ---
 
