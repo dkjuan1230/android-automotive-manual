@@ -1,5 +1,7 @@
 # In-vehicle Android manual
 
+[中文说明 · 多语言车载电子手册](#中文说明)
+
 Java and Kotlin vehicle manual with hierarchical navigation, multilingual offline content, search, WebView and media playback.
 
 車載向けの多言語電子マニュアルです。検索結果から該当ページを開き、目次の選択状態と WebView の表示を合わせる処理を実装しています。
@@ -44,3 +46,16 @@ Read [the app entry points](app/src/main/java/com/autolink/multilanguage), [manu
 ## Public build
 
 The application source and XML layouts are included. Product manuals, artwork, fonts and videos are replaced with synthetic pages, vector placeholders, system fonts and short generated clips. Some product-specific deep links may have no sample target. The default build uses portable property readers. The original vehicle-specific Java readers are in [src/vendor](app/src/vendor). To compile them, provide a compatible authorized app/libs/framework.jar and use -PvehicleSdk. OEM integrations require a compatible system image. Private Maven credentials, production endpoints and signing keys are excluded.
+
+---
+
+## 中文说明
+
+这是一款用 Java 和 Kotlin 编写的车载电子手册。用户可以离线浏览多级目录、搜索章节，并在 WebView 中查看图文和视频。
+
+**可以先试一次搜索。** 切到英文，搜索 `Brightness`，打开结果后对照目录高亮和正文。不同章节可能使用同一个标题，因此程序优先按搜索结果中的 HTML 路径定位，缺少路径时再按标题查找。
+
+- [示例内容](app/src/main/assets/userguide)包含中、英、阿拉伯、西班牙和俄语。公开版使用替代图像、字体和视频，部分车型专属链接可能没有对应示例页。
+- [目录与渲染代码](app/src/main/java/com/autolink/manual)负责页面定位和显示。默认版本可以脱离车机环境查看示例，厂商接口需要相应系统环境。
+
+使用 Android Studio、JDK 17 和 Android SDK 36，最低支持 Android 10。在 Windows 仓库根目录运行 `.\gradlew.bat :app:assembleDebug`。便携调试版曾在本地编译通过，实机和在线服务仍需单独验证。
